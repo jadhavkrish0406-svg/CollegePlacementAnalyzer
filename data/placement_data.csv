@@ -1,0 +1,1001 @@
+College,Tier,Stream,Year,Company,Claimed Placement %,Actual Placement %,Claimed Avg Salary (LPA),Actual Avg Salary (LPA),Students Placed,Internship Converted,City,Company Tier,Placement Gap %,Salary Gap (LPA)
+NIT Trichy,Tier 1,Electronics,2022,Google,93,95,32.2,26.6,750,Yes,Mumbai,Top,-2,5.6
+IIT Bombay,Tier 1,MBA,2023,Ola,100,90,36.9,28.9,731,Yes,Mumbai,Mass,10,8.0
+SRM University,Tier 2,Electronics,2024,HDFC Bank,87,66,10.6,4.8,434,Yes,Mumbai,Good,21,5.8
+Amity University,Tier 2,Data Science,2021,Flipkart,83,59,11.7,5.2,243,Yes,Mumbai,Top,24,6.5
+Amity University,Tier 2,Civil,2023,Infosys,95,76,14.1,8.3,205,Yes,Pune,Mass,19,5.8
+NIT Warangal,Tier 1,Civil,2020,Wipro,90,87,19.9,25.6,640,Yes,Chennai,Mass,3,-5.7
+NIT Trichy,Tier 1,MBA,2021,Flipkart,93,83,43.1,23.3,468,Yes,Chennai,Top,10,19.8
+DY Patil College,Tier 3,Mechanical,2023,Byju's,77,39,6.0,2.7,182,No,Hyderabad,Good,38,3.3
+IIT Madras,Tier 1,Data Science,2022,Ola,91,82,31.3,24.4,754,Yes,Delhi,Mass,9,6.9
+KIIT Bhubaneswar,Tier 2,IT,2020,Infosys,91,61,16.9,5.8,403,No,Mumbai,Mass,30,11.1
+Manipal University,Tier 2,Mechanical,2023,Amazon,90,65,8.8,7.2,308,Yes,Hyderabad,Top,25,1.6
+IIT Delhi,Tier 1,Civil,2020,HCL,90,95,39.6,31.2,765,Yes,Hyderabad,Mass,-5,8.4
+IIT Bombay,Tier 1,Mechanical,2023,TCS,98,94,19.6,22.3,596,No,Hyderabad,Mass,4,-2.7
+IIT Madras,Tier 1,Electronics,2024,Google,89,90,33.1,34.9,762,No,Pune,Top,-1,-1.8
+VIT Vellore,Tier 2,Electronics,2022,Ola,90,74,17.4,4.2,416,Yes,Bangalore,Mass,16,13.2
+Amity University,Tier 2,Civil,2021,Cognizant,94,76,12.2,4.3,331,No,Chennai,Mass,18,7.9
+Lovely Professional University,Tier 3,Data Science,2023,Capgemini,75,39,6.8,4.5,118,Yes,Chennai,Mass,36,2.3
+Thapar University,Tier 2,Civil,2020,Wipro,88,77,15.1,4.3,248,No,Mumbai,Mass,11,10.8
+IIT Bombay,Tier 1,Mechanical,2022,Zomato,91,84,40.2,14.7,685,No,Kolkata,Good,7,25.5
+DY Patil College,Tier 3,Mechanical,2021,Amazon,82,48,6.3,4.5,115,No,Hyderabad,Top,34,1.8
+VIT Vellore,Tier 2,Electronics,2020,Ola,82,73,8.4,8.0,226,No,Delhi,Mass,9,0.4
+DY Patil College,Tier 3,Data Science,2022,Microsoft,86,41,5.4,3.6,185,Yes,Pune,Top,45,1.8
+Manipal University,Tier 2,IT,2020,Ola,88,65,11.0,8.1,320,No,Pune,Mass,23,2.9
+Amity University,Tier 2,MBA,2022,Capgemini,83,68,17.4,9.2,441,No,Chennai,Mass,15,8.2
+LPU Jalandhar,Tier 3,IT,2021,Byju's,75,35,9.8,2.9,190,No,Chennai,Good,40,6.9
+KIIT Bhubaneswar,Tier 2,Civil,2021,HCL,81,55,9.0,7.5,223,Yes,Pune,Mass,26,1.5
+SRM University,Tier 2,Mechanical,2020,Capgemini,92,65,15.3,9.5,202,Yes,Bangalore,Mass,27,5.8
+IIT Bombay,Tier 1,IT,2022,Cognizant,95,87,32.4,12.8,529,Yes,Hyderabad,Mass,8,19.6
+BITS Pilani,Tier 1,Data Science,2023,Wipro,99,87,23.1,15.3,658,No,Delhi,Mass,12,7.8
+Manipal University,Tier 2,Data Science,2021,ICICI Bank,93,77,13.3,7.9,395,No,Mumbai,Good,16,5.4
+MIT Pune,Tier 2,Mechanical,2023,Tech Mahindra,85,78,10.5,6.8,354,No,Bangalore,Mass,7,3.7
+SRM University,Tier 2,Computer Science,2023,Infosys,93,75,14.3,9.5,402,No,Mumbai,Mass,18,4.8
+NIT Warangal,Tier 1,Electronics,2024,Accenture,95,93,22.8,13.1,743,Yes,Chennai,Mass,2,9.7
+VIT Vellore,Tier 2,MBA,2020,IBM,92,63,15.5,8.2,389,No,Kolkata,Good,29,7.3
+MIT Pune,Tier 2,Mechanical,2020,Microsoft,91,66,12.2,4.8,267,Yes,Kolkata,Top,25,7.4
+NIT Trichy,Tier 1,MBA,2020,Wipro,96,84,20.8,16.0,686,No,Hyderabad,Mass,12,4.8
+IIT Madras,Tier 1,Data Science,2022,HCL,94,90,35.2,13.1,421,Yes,Delhi,Mass,4,22.1
+Christ University,Tier 3,Mechanical,2021,Paytm,78,58,6.8,3.3,248,Yes,Pune,Mass,20,3.5
+NIT Trichy,Tier 1,Mechanical,2021,Paytm,95,95,30.4,30.3,491,Yes,Kolkata,Mass,0,0.1
+NMIMS Mumbai,Tier 2,MBA,2024,Paytm,87,69,14.7,6.7,333,No,Chennai,Mass,18,8.0
+NMIMS Mumbai,Tier 2,Data Science,2024,Capgemini,85,69,16.8,5.0,286,Yes,Mumbai,Mass,16,11.8
+Thapar University,Tier 2,Data Science,2024,HCL,94,66,9.7,7.5,457,Yes,Pune,Mass,28,2.2
+SRM University,Tier 2,MBA,2023,TCS,82,64,9.8,8.9,452,Yes,Hyderabad,Mass,18,0.9
+IIT Delhi,Tier 1,IT,2020,Flipkart,100,95,28.8,14.4,573,Yes,Kolkata,Top,5,14.4
+LPU Jalandhar,Tier 3,Mechanical,2022,Deloitte,76,47,6.7,3.7,219,No,Hyderabad,Good,29,3.0
+DY Patil College,Tier 3,Computer Science,2021,HDFC Bank,84,33,5.8,4.5,133,No,Kolkata,Good,51,1.3
+NIT Trichy,Tier 1,IT,2022,Microsoft,88,85,45.0,17.1,445,Yes,Kolkata,Top,3,27.9
+Christ University,Tier 3,Civil,2020,Tech Mahindra,85,50,7.2,4.5,181,Yes,Hyderabad,Mass,35,2.7
+IIT Madras,Tier 1,Civil,2020,Byju's,92,82,27.5,21.8,763,Yes,Pune,Good,10,5.7
+DY Patil College,Tier 3,Electronics,2021,Capgemini,78,56,6.6,4.5,235,No,Mumbai,Mass,22,2.1
+Symbiosis Pune,Tier 2,Data Science,2023,IBM,82,63,17.9,9.9,421,No,Hyderabad,Good,19,8.0
+Thapar University,Tier 2,Computer Science,2024,Amazon,90,59,11.2,8.1,272,Yes,Kolkata,Top,31,3.1
+NMIMS Mumbai,Tier 2,Data Science,2023,Ola,85,72,11.7,5.9,333,No,Hyderabad,Mass,13,5.8
+KIIT Bhubaneswar,Tier 2,Data Science,2020,Capgemini,92,61,15.6,9.9,259,No,Hyderabad,Mass,31,5.7
+VIT Vellore,Tier 2,Mechanical,2020,Wipro,85,63,12.3,7.5,360,Yes,Chennai,Mass,22,4.8
+IIT Madras,Tier 1,Computer Science,2023,Paytm,99,82,37.6,15.2,422,Yes,Kolkata,Mass,17,22.4
+IIT Delhi,Tier 1,Civil,2024,Zomato,89,82,34.4,31.2,465,No,Kolkata,Good,7,3.2
+Amity University,Tier 2,Mechanical,2024,Microsoft,82,55,13.6,8.8,455,Yes,Chennai,Top,27,4.8
+Symbiosis Pune,Tier 2,Computer Science,2020,Wipro,90,71,10.1,8.6,343,No,Mumbai,Mass,19,1.5
+IIT Madras,Tier 1,MBA,2024,Wipro,97,80,38.7,25.6,782,Yes,Kolkata,Mass,17,13.1
+Amity University,Tier 2,IT,2024,Flipkart,95,73,17.3,6.0,384,No,Kolkata,Top,22,11.3
+NIT Trichy,Tier 1,Mechanical,2021,Cognizant,99,92,24.9,14.8,620,Yes,Delhi,Mass,7,10.1
+Christ University,Tier 3,Data Science,2021,Capgemini,75,54,9.8,2.9,172,Yes,Chennai,Mass,21,6.9
+SRM University,Tier 2,MBA,2022,Cognizant,93,73,12.5,6.5,334,No,Mumbai,Mass,20,6.0
+LPU Jalandhar,Tier 3,IT,2023,Capgemini,95,36,7.0,4.2,256,Yes,Delhi,Mass,59,2.8
+NMIMS Mumbai,Tier 2,Computer Science,2020,HCL,85,56,15.3,7.3,335,No,Kolkata,Mass,29,8.0
+BITS Pilani,Tier 1,Mechanical,2024,Tech Mahindra,97,88,44.5,22.1,664,Yes,Hyderabad,Mass,9,22.4
+NMIMS Mumbai,Tier 2,Data Science,2022,Accenture,93,72,14.0,9.6,360,Yes,Chennai,Mass,21,4.4
+NMIMS Mumbai,Tier 2,Electronics,2021,Wipro,85,72,13.2,4.2,423,Yes,Delhi,Mass,13,9.0
+VIT Vellore,Tier 2,Electronics,2024,TCS,81,70,17.9,4.6,284,Yes,Mumbai,Mass,11,13.3
+SRM University,Tier 2,Civil,2023,Zomato,83,75,11.0,9.1,361,No,Hyderabad,Good,8,1.9
+IIT Madras,Tier 1,MBA,2021,Deloitte,93,84,26.1,26.1,777,No,Pune,Good,9,0.0
+Thapar University,Tier 2,Mechanical,2020,Tech Mahindra,86,66,10.2,8.7,451,Yes,Kolkata,Mass,20,1.5
+BITS Pilani,Tier 1,MBA,2024,Flipkart,91,92,41.1,12.4,791,Yes,Bangalore,Top,-1,28.7
+DY Patil College,Tier 3,Computer Science,2022,Accenture,88,37,5.1,3.7,138,Yes,Mumbai,Mass,51,1.4
+Amity University,Tier 2,Data Science,2020,Cognizant,88,73,16.2,4.0,484,No,Mumbai,Mass,15,12.2
+BITS Pilani,Tier 1,Electronics,2024,Wipro,98,89,36.6,16.1,736,Yes,Delhi,Mass,9,20.5
+LPU Jalandhar,Tier 3,Data Science,2024,Amazon,84,34,6.4,2.7,262,No,Hyderabad,Top,50,3.7
+Christ University,Tier 3,MBA,2024,IBM,84,44,7.8,4.1,212,No,Delhi,Good,40,3.7
+SRM University,Tier 2,Data Science,2024,Deloitte,87,71,13.6,9.3,227,Yes,Chennai,Good,16,4.3
+DY Patil College,Tier 3,Civil,2024,Byju's,78,46,9.6,3.5,148,Yes,Delhi,Good,32,6.1
+Amity University,Tier 2,Mechanical,2020,Byju's,81,57,9.5,8.8,276,Yes,Mumbai,Good,24,0.7
+MIT Pune,Tier 2,Electronics,2023,ICICI Bank,92,67,8.4,8.6,227,Yes,Hyderabad,Good,25,-0.2
+IIT Delhi,Tier 1,MBA,2023,IBM,97,91,27.6,27.9,517,No,Bangalore,Good,6,-0.3
+Amity University,Tier 2,MBA,2020,Accenture,95,71,9.4,5.2,293,No,Kolkata,Mass,24,4.2
+IIT Delhi,Tier 1,Data Science,2023,TCS,90,80,27.9,26.7,418,No,Kolkata,Mass,10,1.2
+MIT Pune,Tier 2,Mechanical,2022,Wipro,81,76,13.8,7.1,440,Yes,Mumbai,Mass,5,6.7
+Christ University,Tier 3,Data Science,2022,Tech Mahindra,86,37,6.2,3.5,166,No,Mumbai,Mass,49,2.7
+SRM University,Tier 2,Civil,2020,Byju's,80,74,16.1,9.6,283,Yes,Mumbai,Good,6,6.5
+IIT Madras,Tier 1,Computer Science,2022,Wipro,94,85,20.5,26.0,761,Yes,Hyderabad,Mass,9,-5.5
+VIT Vellore,Tier 2,Civil,2020,Paytm,82,71,12.0,4.2,439,No,Bangalore,Mass,11,7.8
+KIIT Bhubaneswar,Tier 2,Computer Science,2022,Paytm,89,59,17.2,5.1,423,No,Bangalore,Mass,30,12.1
+MIT Pune,Tier 2,IT,2021,HCL,95,69,15.3,7.0,259,No,Hyderabad,Mass,26,8.3
+VIT Vellore,Tier 2,MBA,2020,Capgemini,86,60,15.2,9.7,453,No,Delhi,Mass,26,5.5
+Chandigarh University,Tier 3,MBA,2024,TCS,78,35,9.0,4.1,110,Yes,Pune,Mass,43,4.9
+Christ University,Tier 3,Electronics,2022,Zomato,75,48,5.9,4.5,213,No,Chennai,Good,27,1.4
+LPU Jalandhar,Tier 3,IT,2021,IBM,81,60,9.1,3.4,191,Yes,Mumbai,Good,21,5.7
+NIT Warangal,Tier 1,MBA,2020,Capgemini,90,84,36.6,12.1,763,No,Delhi,Mass,6,24.5
+SRM University,Tier 2,Computer Science,2022,Wipro,89,78,13.8,5.4,487,No,Bangalore,Mass,11,8.4
+NIT Warangal,Tier 1,Mechanical,2024,Byju's,89,95,42.5,14.7,648,Yes,Mumbai,Good,-6,27.8
+Amity University,Tier 2,Computer Science,2022,Microsoft,95,66,14.0,7.2,434,Yes,Hyderabad,Top,29,6.8
+DY Patil College,Tier 3,Data Science,2021,Ola,78,31,6.5,2.7,226,Yes,Kolkata,Mass,47,3.8
+DY Patil College,Tier 3,MBA,2023,ICICI Bank,84,37,8.7,3.4,128,Yes,Bangalore,Good,47,5.3
+SRM University,Tier 2,MBA,2023,Amazon,92,70,13.8,8.6,275,Yes,Chennai,Top,22,5.2
+KIIT Bhubaneswar,Tier 2,Data Science,2021,Capgemini,95,62,8.8,7.2,263,Yes,Hyderabad,Mass,33,1.6
+Manipal University,Tier 2,Computer Science,2021,Amazon,95,57,8.6,5.3,378,Yes,Pune,Top,38,3.3
+KIIT Bhubaneswar,Tier 2,Mechanical,2020,Cognizant,88,63,15.7,8.6,247,No,Delhi,Mass,25,7.1
+Christ University,Tier 3,IT,2023,Flipkart,77,41,6.7,4.1,152,No,Hyderabad,Top,36,2.6
+NMIMS Mumbai,Tier 2,MBA,2020,Zomato,92,62,16.2,5.7,345,No,Pune,Good,30,10.5
+Amity University,Tier 2,Electronics,2022,Flipkart,85,56,12.2,5.2,292,No,Chennai,Top,29,7.0
+NIT Warangal,Tier 1,Computer Science,2021,HDFC Bank,93,86,41.4,30.3,486,No,Bangalore,Good,7,11.1
+Lovely Professional University,Tier 3,Computer Science,2020,Cognizant,87,46,9.3,4.2,291,Yes,Hyderabad,Mass,41,5.1
+Chandigarh University,Tier 3,Electronics,2021,Wipro,86,59,6.1,4.9,230,Yes,Bangalore,Mass,27,1.2
+IIT Madras,Tier 1,Data Science,2020,Amazon,90,91,35.6,22.9,539,Yes,Hyderabad,Top,-1,12.7
+IIT Delhi,Tier 1,Computer Science,2022,IBM,95,92,34.3,16.1,688,Yes,Hyderabad,Good,3,18.2
+NIT Trichy,Tier 1,Electronics,2022,Flipkart,88,95,18.3,27.4,739,Yes,Hyderabad,Top,-7,-9.1
+NIT Warangal,Tier 1,Electronics,2024,IBM,92,94,39.0,13.0,699,Yes,Delhi,Good,-2,26.0
+BITS Pilani,Tier 1,Electronics,2023,Zomato,95,81,28.3,26.8,508,No,Chennai,Good,14,1.5
+Manipal University,Tier 2,Mechanical,2024,HDFC Bank,94,56,11.0,5.7,498,No,Mumbai,Good,38,5.3
+Thapar University,Tier 2,IT,2023,Wipro,88,75,8.4,6.6,202,No,Chennai,Mass,13,1.8
+IIT Madras,Tier 1,IT,2022,Tech Mahindra,91,90,32.6,19.7,669,No,Kolkata,Mass,1,12.9
+Christ University,Tier 3,Civil,2020,Flipkart,83,33,5.7,4.5,296,Yes,Mumbai,Top,50,1.2
+Christ University,Tier 3,Mechanical,2021,Microsoft,93,52,7.5,4.4,246,Yes,Delhi,Top,41,3.1
+Thapar University,Tier 2,Civil,2022,HDFC Bank,81,71,10.2,4.3,292,No,Mumbai,Good,10,5.9
+LPU Jalandhar,Tier 3,MBA,2022,Paytm,79,50,5.3,4.4,206,No,Delhi,Mass,29,0.9
+Lovely Professional University,Tier 3,Data Science,2020,Paytm,78,56,8.7,4.8,119,No,Delhi,Mass,22,3.9
+SRM University,Tier 2,IT,2022,Google,82,63,11.9,5.1,326,No,Bangalore,Top,19,6.8
+DY Patil College,Tier 3,IT,2022,Deloitte,86,56,7.2,4.5,296,No,Kolkata,Good,30,2.7
+IIT Bombay,Tier 1,IT,2020,Accenture,100,88,34.1,23.2,655,Yes,Kolkata,Mass,12,10.9
+NIT Trichy,Tier 1,Computer Science,2022,Cognizant,96,85,31.6,14.7,746,Yes,Delhi,Mass,11,16.9
+DY Patil College,Tier 3,Civil,2023,Zomato,88,42,6.1,4.7,124,Yes,Delhi,Good,46,1.4
+SRM University,Tier 2,Data Science,2023,TCS,87,75,10.9,8.3,368,Yes,Hyderabad,Mass,12,2.6
+MIT Pune,Tier 2,Mechanical,2023,Capgemini,81,67,11.9,7.6,213,Yes,Hyderabad,Mass,14,4.3
+NIT Trichy,Tier 1,Civil,2023,HCL,94,91,21.6,19.5,545,No,Delhi,Mass,3,2.1
+Symbiosis Pune,Tier 2,MBA,2022,Paytm,93,73,8.8,5.2,262,No,Hyderabad,Mass,20,3.6
+Manipal University,Tier 2,IT,2021,Capgemini,95,75,13.7,8.1,401,Yes,Bangalore,Mass,20,5.6
+BITS Pilani,Tier 1,Mechanical,2023,HCL,97,82,19.3,19.5,591,Yes,Bangalore,Mass,15,-0.2
+LPU Jalandhar,Tier 3,Civil,2023,Deloitte,82,46,7.0,4.4,251,Yes,Delhi,Good,36,2.6
+IIT Bombay,Tier 1,IT,2022,HCL,95,88,20.3,19.5,454,Yes,Chennai,Mass,7,0.8
+SRM University,Tier 2,IT,2024,IBM,89,67,13.0,4.6,365,No,Hyderabad,Good,22,8.4
+Lovely Professional University,Tier 3,Mechanical,2022,Paytm,77,59,8.9,4.3,139,Yes,Pune,Mass,18,4.6
+BITS Pilani,Tier 1,MBA,2020,Cognizant,94,87,21.5,32.0,414,No,Mumbai,Mass,7,-10.5
+Lovely Professional University,Tier 3,Electronics,2023,Zomato,76,46,5.7,3.4,120,No,Hyderabad,Good,30,2.3
+NIT Trichy,Tier 1,Mechanical,2020,HCL,96,92,33.1,17.1,635,No,Bangalore,Mass,4,16.0
+Symbiosis Pune,Tier 2,Electronics,2023,Paytm,84,66,12.9,6.8,445,No,Bangalore,Mass,18,6.1
+Lovely Professional University,Tier 3,MBA,2024,Google,78,56,8.3,3.7,216,No,Pune,Top,22,4.6
+Thapar University,Tier 2,Computer Science,2021,HDFC Bank,94,66,10.0,9.3,337,No,Chennai,Good,28,0.7
+VIT Vellore,Tier 2,Data Science,2024,HCL,85,70,14.2,4.9,202,No,Delhi,Mass,15,9.3
+NIT Warangal,Tier 1,Mechanical,2022,Amazon,90,95,37.9,33.3,568,Yes,Pune,Top,-5,4.6
+NMIMS Mumbai,Tier 2,Electronics,2022,Capgemini,86,74,10.5,6.7,222,Yes,Pune,Mass,12,3.8
+BITS Pilani,Tier 1,MBA,2020,HCL,100,80,19.9,20.9,735,No,Mumbai,Mass,20,-1.0
+DY Patil College,Tier 3,Civil,2020,Zomato,81,46,8.9,2.8,259,Yes,Bangalore,Good,35,6.1
+Lovely Professional University,Tier 3,IT,2022,HDFC Bank,79,58,6.6,4.3,215,No,Chennai,Good,21,2.3
+IIT Bombay,Tier 1,Computer Science,2022,Ola,88,84,43.0,26.5,566,Yes,Pune,Mass,4,16.5
+Thapar University,Tier 2,Mechanical,2022,Microsoft,93,69,8.9,9.9,491,Yes,Chennai,Top,24,-1.0
+MIT Pune,Tier 2,Electronics,2023,HCL,82,60,14.7,5.2,266,Yes,Delhi,Mass,22,9.5
+Chandigarh University,Tier 3,Civil,2024,Capgemini,88,37,7.1,2.8,154,Yes,Hyderabad,Mass,51,4.3
+IIT Bombay,Tier 1,Electronics,2023,Flipkart,91,82,27.4,27.9,424,No,Delhi,Top,9,-0.5
+NIT Trichy,Tier 1,MBA,2021,Capgemini,98,88,26.7,13.4,729,Yes,Mumbai,Mass,10,13.3
+NMIMS Mumbai,Tier 2,Mechanical,2023,Tech Mahindra,84,61,13.9,4.8,344,Yes,Chennai,Mass,23,9.1
+Symbiosis Pune,Tier 2,MBA,2022,Accenture,88,59,8.2,9.1,365,No,Chennai,Mass,29,-0.9
+Amity University,Tier 2,Electronics,2023,Ola,90,60,11.0,6.8,228,No,Bangalore,Mass,30,4.2
+IIT Delhi,Tier 1,Mechanical,2020,Google,99,85,44.7,15.9,780,No,Chennai,Top,14,28.8
+Amity University,Tier 2,Data Science,2022,Ola,82,66,14.2,6.1,236,Yes,Chennai,Mass,16,8.1
+KIIT Bhubaneswar,Tier 2,Electronics,2024,Byju's,82,74,17.9,9.3,480,No,Chennai,Good,8,8.6
+IIT Madras,Tier 1,IT,2023,Amazon,94,83,29.9,25.9,708,Yes,Delhi,Top,11,4.0
+IIT Madras,Tier 1,Mechanical,2022,Byju's,96,87,21.9,30.2,595,Yes,Chennai,Good,9,-8.3
+Chandigarh University,Tier 3,Data Science,2020,TCS,87,43,5.2,4.1,123,No,Bangalore,Mass,44,1.1
+IIT Madras,Tier 1,Mechanical,2020,Deloitte,96,90,40.1,26.1,604,Yes,Hyderabad,Good,6,14.0
+DY Patil College,Tier 3,Computer Science,2023,Google,85,53,6.0,2.9,165,Yes,Chennai,Top,32,3.1
+NIT Warangal,Tier 1,IT,2022,Deloitte,92,83,28.1,34.3,491,No,Chennai,Good,9,-6.2
+NIT Warangal,Tier 1,Mechanical,2024,Zomato,96,95,38.5,31.7,522,Yes,Kolkata,Good,1,6.8
+Chandigarh University,Tier 3,Civil,2021,Wipro,89,51,9.3,2.7,297,Yes,Hyderabad,Mass,38,6.6
+DY Patil College,Tier 3,Electronics,2020,IBM,75,45,5.6,4.6,202,Yes,Hyderabad,Good,30,1.0
+BITS Pilani,Tier 1,Civil,2021,HDFC Bank,100,95,19.5,23.3,445,No,Delhi,Good,5,-3.8
+SRM University,Tier 2,Electronics,2024,Cognizant,93,61,17.5,10.0,210,No,Pune,Mass,32,7.5
+Lovely Professional University,Tier 3,MBA,2023,Zomato,78,48,9.6,4.0,153,Yes,Kolkata,Good,30,5.6
+Thapar University,Tier 2,Electronics,2020,Microsoft,93,60,16.7,9.0,283,No,Delhi,Top,33,7.7
+Manipal University,Tier 2,Computer Science,2021,Flipkart,84,75,16.2,5.7,398,Yes,Bangalore,Top,9,10.5
+VIT Vellore,Tier 2,Data Science,2020,Cognizant,84,68,8.1,8.4,406,Yes,Kolkata,Mass,16,-0.3
+DY Patil College,Tier 3,MBA,2021,IBM,93,30,8.5,4.3,172,Yes,Pune,Good,63,4.2
+VIT Vellore,Tier 2,Mechanical,2022,Capgemini,83,62,9.1,5.5,278,Yes,Pune,Mass,21,3.6
+Symbiosis Pune,Tier 2,Electronics,2022,Wipro,83,56,12.5,6.0,261,No,Mumbai,Mass,27,6.5
+Christ University,Tier 3,Computer Science,2023,Deloitte,93,34,5.1,3.9,176,Yes,Hyderabad,Good,59,1.2
+NMIMS Mumbai,Tier 2,Civil,2024,Paytm,83,73,10.1,9.4,451,Yes,Delhi,Mass,10,0.7
+LPU Jalandhar,Tier 3,Data Science,2020,HDFC Bank,84,48,7.7,4.0,210,No,Mumbai,Good,36,3.7
+Lovely Professional University,Tier 3,MBA,2024,Ola,92,35,6.0,2.9,288,Yes,Bangalore,Mass,57,3.1
+LPU Jalandhar,Tier 3,Data Science,2021,Capgemini,86,34,7.6,3.9,179,No,Mumbai,Mass,52,3.7
+NIT Trichy,Tier 1,MBA,2023,Byju's,94,81,25.0,12.1,750,Yes,Hyderabad,Good,13,12.9
+Amity University,Tier 2,Computer Science,2022,ICICI Bank,88,73,12.8,9.9,267,Yes,Mumbai,Good,15,2.9
+Amity University,Tier 2,Civil,2022,IBM,92,59,15.3,4.2,383,Yes,Chennai,Good,33,11.1
+IIT Madras,Tier 1,MBA,2023,Byju's,98,81,21.8,22.8,740,Yes,Hyderabad,Good,17,-1.0
+MIT Pune,Tier 2,Mechanical,2020,Infosys,95,60,15.0,8.6,249,Yes,Pune,Mass,35,6.4
+IIT Bombay,Tier 1,Data Science,2024,Tech Mahindra,97,88,18.5,12.8,588,No,Mumbai,Mass,9,5.7
+KIIT Bhubaneswar,Tier 2,Electronics,2021,Byju's,95,60,13.8,7.2,462,Yes,Bangalore,Good,35,6.6
+DY Patil College,Tier 3,Data Science,2024,Paytm,76,46,8.3,3.7,151,Yes,Chennai,Mass,30,4.6
+Amity University,Tier 2,Data Science,2022,Wipro,85,67,8.4,8.8,450,Yes,Mumbai,Mass,18,-0.4
+KIIT Bhubaneswar,Tier 2,IT,2023,Accenture,88,74,9.7,8.9,428,No,Bangalore,Mass,14,0.8
+Amity University,Tier 2,Civil,2022,Microsoft,92,73,10.8,6.7,398,Yes,Bangalore,Top,19,4.1
+IIT Bombay,Tier 1,Data Science,2022,Tech Mahindra,90,80,39.3,17.5,643,No,Kolkata,Mass,10,21.8
+IIT Madras,Tier 1,Electronics,2021,Amazon,97,89,34.7,24.8,537,Yes,Bangalore,Top,8,9.9
+IIT Delhi,Tier 1,IT,2020,Paytm,97,82,19.4,12.3,688,No,Delhi,Mass,15,7.1
+Amity University,Tier 2,MBA,2020,Infosys,92,61,14.5,8.4,416,No,Kolkata,Mass,31,6.1
+IIT Madras,Tier 1,IT,2021,Ola,88,94,18.2,33.8,446,Yes,Kolkata,Mass,-6,-15.6
+IIT Delhi,Tier 1,Civil,2023,Capgemini,94,95,28.5,15.1,787,No,Delhi,Mass,-1,13.4
+MIT Pune,Tier 2,Electronics,2024,HCL,90,70,10.7,5.8,416,No,Bangalore,Mass,20,4.9
+IIT Madras,Tier 1,MBA,2023,IBM,99,85,41.0,26.9,588,Yes,Mumbai,Good,14,14.1
+Lovely Professional University,Tier 3,Data Science,2024,Accenture,82,37,8.3,2.7,257,No,Mumbai,Mass,45,5.6
+Amity University,Tier 2,MBA,2020,TCS,81,68,16.6,6.9,295,Yes,Pune,Mass,13,9.7
+SRM University,Tier 2,Data Science,2022,Accenture,95,74,8.2,5.8,422,Yes,Delhi,Mass,21,2.4
+Chandigarh University,Tier 3,MBA,2022,Flipkart,83,34,9.3,4.3,261,Yes,Pune,Top,49,5.0
+VIT Vellore,Tier 2,MBA,2023,Microsoft,91,73,14.5,9.1,418,Yes,Mumbai,Top,18,5.4
+DY Patil College,Tier 3,Data Science,2021,ICICI Bank,75,56,6.2,4.4,123,Yes,Kolkata,Good,19,1.8
+NIT Warangal,Tier 1,IT,2024,ICICI Bank,93,85,28.3,12.6,420,Yes,Mumbai,Good,8,15.7
+KIIT Bhubaneswar,Tier 2,MBA,2022,Byju's,89,74,17.8,6.7,462,No,Delhi,Good,15,11.1
+KIIT Bhubaneswar,Tier 2,Computer Science,2023,Ola,89,76,9.0,8.6,374,No,Hyderabad,Mass,13,0.4
+Chandigarh University,Tier 3,MBA,2021,Ola,83,46,6.6,4.7,218,No,Chennai,Mass,37,1.9
+Amity University,Tier 2,MBA,2020,Microsoft,95,63,16.7,6.4,314,No,Bangalore,Top,32,10.3
+Chandigarh University,Tier 3,Computer Science,2021,Deloitte,78,35,7.7,4.5,265,Yes,Hyderabad,Good,43,3.2
+Manipal University,Tier 2,Electronics,2020,Tech Mahindra,87,78,9.9,6.2,279,Yes,Kolkata,Mass,9,3.7
+VIT Vellore,Tier 2,Data Science,2023,Capgemini,84,76,13.0,6.8,453,Yes,Kolkata,Mass,8,6.2
+NIT Trichy,Tier 1,Mechanical,2021,Deloitte,92,90,30.4,26.6,669,No,Pune,Good,2,3.8
+NIT Trichy,Tier 1,Computer Science,2023,Ola,99,94,43.0,31.8,722,Yes,Mumbai,Mass,5,11.2
+Manipal University,Tier 2,Civil,2020,ICICI Bank,94,74,8.2,4.4,468,No,Hyderabad,Good,20,3.8
+NMIMS Mumbai,Tier 2,Electronics,2022,Cognizant,90,73,10.5,9.4,242,Yes,Bangalore,Mass,17,1.1
+Manipal University,Tier 2,MBA,2022,Tech Mahindra,88,57,13.3,6.0,348,Yes,Chennai,Mass,31,7.3
+Manipal University,Tier 2,IT,2020,TCS,93,62,11.3,4.2,439,No,Hyderabad,Mass,31,7.1
+LPU Jalandhar,Tier 3,Computer Science,2024,HDFC Bank,94,42,7.0,3.6,211,Yes,Kolkata,Good,52,3.4
+IIT Delhi,Tier 1,Electronics,2024,Accenture,98,92,22.2,18.2,440,No,Bangalore,Mass,6,4.0
+NIT Trichy,Tier 1,Electronics,2022,Zomato,89,84,27.4,33.8,644,Yes,Hyderabad,Good,5,-6.4
+IIT Delhi,Tier 1,MBA,2022,IBM,91,83,27.5,24.5,553,Yes,Bangalore,Good,8,3.0
+Christ University,Tier 3,Mechanical,2021,Wipro,89,30,8.1,4.5,138,No,Hyderabad,Mass,59,3.6
+MIT Pune,Tier 2,IT,2021,Accenture,86,61,10.4,8.7,265,Yes,Mumbai,Mass,25,1.7
+NIT Trichy,Tier 1,IT,2022,Cognizant,94,93,44.4,13.9,750,Yes,Mumbai,Mass,1,30.5
+Amity University,Tier 2,IT,2024,Tech Mahindra,95,59,13.0,9.3,353,No,Delhi,Mass,36,3.7
+VIT Vellore,Tier 2,Data Science,2021,Zomato,91,74,16.1,8.4,327,No,Bangalore,Good,17,7.7
+VIT Vellore,Tier 2,Civil,2020,HCL,81,58,14.3,4.3,467,No,Kolkata,Mass,23,10.0
+DY Patil College,Tier 3,Electronics,2021,Deloitte,91,35,9.4,4.9,209,No,Pune,Good,56,4.5
+LPU Jalandhar,Tier 3,Civil,2021,Google,80,45,9.5,4.2,175,Yes,Delhi,Top,35,5.3
+NIT Warangal,Tier 1,Civil,2021,ICICI Bank,89,81,40.0,32.4,691,No,Bangalore,Good,8,7.6
+Manipal University,Tier 2,Electronics,2023,HDFC Bank,89,72,8.3,4.7,224,No,Kolkata,Good,17,3.6
+BITS Pilani,Tier 1,Data Science,2020,Tech Mahindra,99,83,33.0,20.4,682,No,Chennai,Mass,16,12.6
+SRM University,Tier 2,IT,2022,HDFC Bank,92,57,10.8,7.7,239,No,Chennai,Good,35,3.1
+LPU Jalandhar,Tier 3,Electronics,2024,Accenture,79,45,5.8,3.4,111,No,Kolkata,Mass,34,2.4
+Amity University,Tier 2,Data Science,2024,Deloitte,80,76,17.0,5.1,462,No,Hyderabad,Good,4,11.9
+IIT Madras,Tier 1,Mechanical,2022,Deloitte,90,84,35.7,24.9,455,No,Hyderabad,Good,6,10.8
+LPU Jalandhar,Tier 3,Data Science,2023,HCL,81,58,5.4,2.7,230,Yes,Hyderabad,Mass,23,2.7
+DY Patil College,Tier 3,Electronics,2024,Wipro,81,49,6.9,4.3,208,Yes,Kolkata,Mass,32,2.6
+NIT Trichy,Tier 1,MBA,2021,Zomato,88,80,43.9,16.7,611,Yes,Pune,Good,8,27.2
+IIT Delhi,Tier 1,Data Science,2024,Infosys,91,93,34.5,34.6,448,Yes,Pune,Mass,-2,-0.1
+DY Patil College,Tier 3,Electronics,2020,Accenture,76,46,8.1,3.1,218,No,Hyderabad,Mass,30,5.0
+IIT Bombay,Tier 1,Data Science,2020,TCS,95,93,24.1,14.6,738,Yes,Delhi,Mass,2,9.5
+IIT Madras,Tier 1,Computer Science,2022,HCL,88,91,24.5,23.0,768,No,Bangalore,Mass,-3,1.5
+Amity University,Tier 2,Mechanical,2023,Accenture,91,56,9.5,9.6,491,Yes,Mumbai,Mass,35,-0.1
+BITS Pilani,Tier 1,Computer Science,2023,Amazon,99,93,44.2,25.3,529,No,Chennai,Top,6,18.9
+Manipal University,Tier 2,IT,2024,Microsoft,86,62,17.1,9.8,381,No,Hyderabad,Top,24,7.3
+Chandigarh University,Tier 3,Data Science,2023,ICICI Bank,83,60,6.6,3.0,165,No,Chennai,Good,23,3.6
+Chandigarh University,Tier 3,IT,2023,Amazon,86,55,7.7,4.4,249,Yes,Delhi,Top,31,3.3
+VIT Vellore,Tier 2,Data Science,2024,Byju's,94,70,10.1,5.4,241,No,Chennai,Good,24,4.7
+Christ University,Tier 3,MBA,2020,Amazon,91,55,5.7,3.4,296,No,Delhi,Top,36,2.3
+IIT Delhi,Tier 1,MBA,2021,HCL,94,92,32.6,18.1,657,Yes,Delhi,Mass,2,14.5
+BITS Pilani,Tier 1,MBA,2022,Byju's,98,91,39.6,27.6,408,Yes,Pune,Good,7,12.0
+Christ University,Tier 3,Mechanical,2020,IBM,78,48,9.3,3.2,129,Yes,Hyderabad,Good,30,6.1
+IIT Bombay,Tier 1,Data Science,2023,Deloitte,98,83,26.3,13.5,779,No,Chennai,Good,15,12.8
+Christ University,Tier 3,Data Science,2023,Microsoft,75,43,8.5,3.4,269,No,Bangalore,Top,32,5.1
+SRM University,Tier 2,Civil,2024,Capgemini,87,59,13.2,6.9,436,No,Mumbai,Mass,28,6.3
+LPU Jalandhar,Tier 3,Electronics,2022,Amazon,86,38,5.7,3.8,145,Yes,Chennai,Top,48,1.9
+Symbiosis Pune,Tier 2,Computer Science,2021,Amazon,95,70,18.0,4.7,293,Yes,Chennai,Top,25,13.3
+Manipal University,Tier 2,Data Science,2024,IBM,94,62,17.8,8.3,401,No,Bangalore,Good,32,9.5
+DY Patil College,Tier 3,Mechanical,2024,Capgemini,80,59,5.7,4.2,111,No,Chennai,Mass,21,1.5
+Chandigarh University,Tier 3,Computer Science,2021,TCS,90,57,9.7,3.8,121,No,Kolkata,Mass,33,5.9
+NIT Warangal,Tier 1,Electronics,2021,Paytm,97,82,42.8,18.7,613,No,Delhi,Mass,15,24.1
+VIT Vellore,Tier 2,Civil,2023,Google,91,64,11.2,7.7,352,No,Chennai,Top,27,3.5
+Symbiosis Pune,Tier 2,Computer Science,2024,Deloitte,91,74,13.6,8.8,360,No,Hyderabad,Good,17,4.8
+VIT Vellore,Tier 2,Mechanical,2020,Ola,85,72,17.5,9.7,500,No,Pune,Mass,13,7.8
+IIT Delhi,Tier 1,Electronics,2020,IBM,92,93,21.2,30.6,770,No,Chennai,Good,-1,-9.4
+KIIT Bhubaneswar,Tier 2,MBA,2024,Capgemini,82,63,11.2,9.6,432,No,Pune,Mass,19,1.6
+DY Patil College,Tier 3,MBA,2021,TCS,84,36,9.4,2.7,293,No,Delhi,Mass,48,6.7
+IIT Delhi,Tier 1,MBA,2022,Google,88,80,37.6,32.5,743,No,Pune,Top,8,5.1
+MIT Pune,Tier 2,Electronics,2021,Google,92,77,15.7,6.7,430,No,Bangalore,Top,15,9.0
+IIT Delhi,Tier 1,Civil,2021,Flipkart,88,80,41.8,13.8,719,Yes,Kolkata,Top,8,28.0
+IIT Delhi,Tier 1,Mechanical,2022,Wipro,90,83,29.2,32.7,535,Yes,Pune,Mass,7,-3.5
+KIIT Bhubaneswar,Tier 2,Data Science,2021,Ola,86,71,12.1,5.7,374,No,Hyderabad,Mass,15,6.4
+Chandigarh University,Tier 3,MBA,2022,Accenture,82,30,7.2,4.9,147,Yes,Bangalore,Mass,52,2.3
+Lovely Professional University,Tier 3,Electronics,2024,Byju's,95,42,9.7,2.8,154,No,Bangalore,Good,53,6.9
+Lovely Professional University,Tier 3,Computer Science,2022,Amazon,82,50,9.5,3.2,147,Yes,Pune,Top,32,6.3
+BITS Pilani,Tier 1,MBA,2020,Tech Mahindra,98,86,43.2,28.0,440,No,Hyderabad,Mass,12,15.2
+IIT Delhi,Tier 1,IT,2022,HCL,91,90,25.4,23.4,782,Yes,Chennai,Mass,1,2.0
+Lovely Professional University,Tier 3,Mechanical,2021,Google,83,43,8.9,4.7,254,No,Kolkata,Top,40,4.2
+IIT Madras,Tier 1,Computer Science,2024,Deloitte,98,91,20.9,24.0,532,Yes,Delhi,Good,7,-3.1
+BITS Pilani,Tier 1,Civil,2022,Accenture,94,83,23.0,26.4,744,No,Bangalore,Mass,11,-3.4
+IIT Madras,Tier 1,Civil,2021,Flipkart,96,84,38.6,18.7,454,Yes,Chennai,Top,12,19.9
+Thapar University,Tier 2,Electronics,2022,HDFC Bank,80,68,14.1,9.8,422,Yes,Kolkata,Good,12,4.3
+IIT Madras,Tier 1,Civil,2024,ICICI Bank,100,88,25.2,24.5,673,Yes,Mumbai,Good,12,0.7
+Amity University,Tier 2,IT,2024,HCL,80,63,13.7,4.8,209,Yes,Bangalore,Mass,17,8.9
+Christ University,Tier 3,MBA,2020,Paytm,90,57,6.2,3.4,101,No,Pune,Mass,33,2.8
+NIT Trichy,Tier 1,Computer Science,2024,Capgemini,90,93,24.3,22.2,602,Yes,Kolkata,Mass,-3,2.1
+KIIT Bhubaneswar,Tier 2,MBA,2021,Paytm,85,73,14.9,7.9,259,Yes,Bangalore,Mass,12,7.0
+Amity University,Tier 2,Data Science,2024,Capgemini,80,66,11.6,5.7,206,No,Kolkata,Mass,14,5.9
+KIIT Bhubaneswar,Tier 2,Mechanical,2024,Ola,87,74,14.9,4.4,287,Yes,Mumbai,Mass,13,10.5
+Thapar University,Tier 2,MBA,2021,Accenture,88,63,12.8,9.2,444,No,Chennai,Mass,25,3.6
+IIT Delhi,Tier 1,Electronics,2021,Tech Mahindra,97,92,31.6,17.3,635,No,Mumbai,Mass,5,14.3
+Thapar University,Tier 2,MBA,2024,Tech Mahindra,89,61,14.0,9.7,407,No,Mumbai,Mass,28,4.3
+IIT Madras,Tier 1,Mechanical,2024,Deloitte,99,93,37.2,26.8,736,No,Chennai,Good,6,10.4
+Manipal University,Tier 2,Computer Science,2022,Paytm,88,72,11.7,6.5,449,Yes,Delhi,Mass,16,5.2
+KIIT Bhubaneswar,Tier 2,IT,2024,Amazon,93,72,16.5,6.1,355,Yes,Mumbai,Top,21,10.4
+KIIT Bhubaneswar,Tier 2,Computer Science,2020,Zomato,92,70,12.9,7.9,384,No,Delhi,Good,22,5.0
+Lovely Professional University,Tier 3,Computer Science,2020,Paytm,86,35,5.7,3.3,276,Yes,Hyderabad,Mass,51,2.4
+MIT Pune,Tier 2,Electronics,2020,Ola,94,66,9.9,7.6,402,No,Mumbai,Mass,28,2.3
+SRM University,Tier 2,Mechanical,2020,Wipro,88,72,8.3,8.2,354,No,Mumbai,Mass,16,0.1
+VIT Vellore,Tier 2,Computer Science,2024,Cognizant,86,72,15.6,9.1,244,No,Chennai,Mass,14,6.5
+MIT Pune,Tier 2,Computer Science,2022,HCL,94,70,8.2,6.7,264,No,Bangalore,Mass,24,1.5
+Amity University,Tier 2,IT,2021,Accenture,89,63,10.7,5.8,269,No,Hyderabad,Mass,26,4.9
+SRM University,Tier 2,Civil,2024,Microsoft,92,64,12.1,4.8,207,Yes,Pune,Top,28,7.3
+Christ University,Tier 3,IT,2023,Zomato,93,48,8.7,4.5,148,No,Kolkata,Good,45,4.2
+NIT Warangal,Tier 1,Mechanical,2024,Accenture,89,91,44.7,15.9,457,Yes,Kolkata,Mass,-2,28.8
+Symbiosis Pune,Tier 2,Mechanical,2020,Amazon,80,77,15.6,5.6,208,No,Mumbai,Top,3,10.0
+LPU Jalandhar,Tier 3,Electronics,2023,Tech Mahindra,91,42,5.3,3.7,278,Yes,Pune,Mass,49,1.6
+MIT Pune,Tier 2,MBA,2024,Cognizant,91,78,17.3,9.8,296,Yes,Chennai,Mass,13,7.5
+IIT Madras,Tier 1,MBA,2022,ICICI Bank,96,84,44.6,29.7,413,Yes,Hyderabad,Good,12,14.9
+IIT Bombay,Tier 1,MBA,2022,Capgemini,98,83,41.4,13.1,507,No,Chennai,Mass,15,28.3
+LPU Jalandhar,Tier 3,Civil,2023,IBM,94,53,7.4,3.4,223,Yes,Delhi,Good,41,4.0
+Thapar University,Tier 2,Mechanical,2021,Paytm,89,62,11.2,6.7,274,No,Pune,Mass,27,4.5
+KIIT Bhubaneswar,Tier 2,Civil,2023,Cognizant,89,69,12.6,5.0,323,No,Pune,Mass,20,7.6
+NIT Trichy,Tier 1,MBA,2022,Ola,98,85,24.7,33.3,623,No,Hyderabad,Mass,13,-8.6
+IIT Madras,Tier 1,MBA,2023,Capgemini,89,83,28.9,28.4,720,Yes,Chennai,Mass,6,0.5
+DY Patil College,Tier 3,IT,2020,IBM,90,36,5.2,3.2,237,No,Chennai,Good,54,2.0
+VIT Vellore,Tier 2,Mechanical,2020,Amazon,82,71,15.4,9.8,297,Yes,Hyderabad,Top,11,5.6
+Lovely Professional University,Tier 3,MBA,2021,HDFC Bank,85,42,6.9,4.6,122,No,Chennai,Good,43,2.3
+SRM University,Tier 2,Computer Science,2023,Byju's,88,65,11.1,8.2,354,No,Mumbai,Good,23,2.9
+NIT Warangal,Tier 1,Data Science,2023,Amazon,98,81,34.5,27.3,794,Yes,Pune,Top,17,7.2
+NMIMS Mumbai,Tier 2,Mechanical,2023,Byju's,90,60,15.4,4.9,437,No,Mumbai,Good,30,10.5
+IIT Madras,Tier 1,Civil,2023,Amazon,92,92,34.0,17.5,475,No,Hyderabad,Top,0,16.5
+Amity University,Tier 2,Mechanical,2021,HDFC Bank,88,75,13.3,4.2,442,Yes,Delhi,Good,13,9.1
+NMIMS Mumbai,Tier 2,Electronics,2022,Zomato,89,55,16.8,5.9,416,No,Kolkata,Good,34,10.9
+Symbiosis Pune,Tier 2,Computer Science,2024,Cognizant,86,57,15.9,4.8,211,Yes,Chennai,Mass,29,11.1
+BITS Pilani,Tier 1,MBA,2021,Amazon,90,84,32.1,18.0,459,Yes,Mumbai,Top,6,14.1
+LPU Jalandhar,Tier 3,Electronics,2022,HCL,91,45,7.3,3.0,142,No,Chennai,Mass,46,4.3
+DY Patil College,Tier 3,IT,2022,Deloitte,82,59,9.1,3.9,139,Yes,Pune,Good,23,5.2
+Symbiosis Pune,Tier 2,Mechanical,2022,Paytm,81,74,8.4,4.2,427,No,Chennai,Mass,7,4.2
+Thapar University,Tier 2,Mechanical,2023,Infosys,92,68,18.0,5.9,448,No,Hyderabad,Mass,24,12.1
+Lovely Professional University,Tier 3,IT,2021,Tech Mahindra,85,32,7.6,3.4,220,No,Chennai,Mass,53,4.2
+IIT Bombay,Tier 1,Data Science,2022,TCS,98,82,28.7,20.6,410,Yes,Bangalore,Mass,16,8.1
+DY Patil College,Tier 3,Electronics,2024,HDFC Bank,79,38,8.7,3.8,215,No,Delhi,Good,41,4.9
+Symbiosis Pune,Tier 2,Computer Science,2024,Cognizant,80,62,13.6,5.0,499,No,Chennai,Mass,18,8.6
+NIT Trichy,Tier 1,MBA,2020,Google,98,91,31.9,18.9,524,No,Chennai,Top,7,13.0
+NIT Warangal,Tier 1,Electronics,2022,Capgemini,95,82,35.0,33.2,503,No,Kolkata,Mass,13,1.8
+SRM University,Tier 2,Civil,2021,Byju's,89,74,8.5,6.4,350,No,Hyderabad,Good,15,2.1
+NIT Trichy,Tier 1,MBA,2023,ICICI Bank,92,81,25.9,23.5,691,Yes,Chennai,Good,11,2.4
+NIT Trichy,Tier 1,Electronics,2020,HDFC Bank,94,92,28.7,15.3,600,Yes,Hyderabad,Good,2,13.4
+DY Patil College,Tier 3,Computer Science,2022,IBM,87,59,6.5,3.6,113,Yes,Mumbai,Good,28,2.9
+NIT Warangal,Tier 1,Mechanical,2023,HDFC Bank,94,92,40.3,19.4,570,Yes,Hyderabad,Good,2,20.9
+SRM University,Tier 2,Electronics,2021,IBM,81,74,12.6,4.0,204,No,Pune,Good,7,8.6
+Symbiosis Pune,Tier 2,IT,2021,Deloitte,86,75,12.2,8.4,252,No,Delhi,Good,11,3.8
+Thapar University,Tier 2,Computer Science,2020,HDFC Bank,90,71,14.1,9.9,421,No,Chennai,Good,19,4.2
+VIT Vellore,Tier 2,Data Science,2020,Amazon,87,64,8.5,6.0,412,Yes,Kolkata,Top,23,2.5
+MIT Pune,Tier 2,Data Science,2022,Wipro,95,77,13.2,8.2,453,No,Hyderabad,Mass,18,5.0
+VIT Vellore,Tier 2,Mechanical,2023,Ola,91,74,9.4,6.8,496,Yes,Delhi,Mass,17,2.6
+SRM University,Tier 2,Computer Science,2024,TCS,89,56,16.3,5.7,483,No,Delhi,Mass,33,10.6
+Lovely Professional University,Tier 3,MBA,2023,Microsoft,80,60,7.3,4.9,174,Yes,Mumbai,Top,20,2.4
+Chandigarh University,Tier 3,IT,2021,Zomato,92,54,8.6,5.0,109,No,Bangalore,Good,38,3.6
+SRM University,Tier 2,MBA,2021,Infosys,85,60,9.1,7.4,449,Yes,Kolkata,Mass,25,1.7
+IIT Delhi,Tier 1,MBA,2022,Flipkart,92,95,39.0,15.4,604,No,Delhi,Top,-3,23.6
+IIT Madras,Tier 1,Civil,2024,Microsoft,89,94,43.3,25.0,648,No,Hyderabad,Top,-5,18.3
+Manipal University,Tier 2,Computer Science,2022,Byju's,95,55,15.0,9.4,462,No,Bangalore,Good,40,5.6
+SRM University,Tier 2,Computer Science,2021,Zomato,84,61,9.4,6.7,449,Yes,Mumbai,Good,23,2.7
+IIT Delhi,Tier 1,Data Science,2021,Amazon,99,89,29.2,27.9,518,Yes,Pune,Top,10,1.3
+IIT Bombay,Tier 1,Electronics,2023,Deloitte,92,86,30.2,28.8,765,Yes,Pune,Good,6,1.4
+MIT Pune,Tier 2,IT,2024,Ola,85,56,9.8,9.4,231,Yes,Pune,Mass,29,0.4
+NIT Warangal,Tier 1,IT,2023,HDFC Bank,98,87,33.9,15.2,670,Yes,Delhi,Good,11,18.7
+SRM University,Tier 2,Data Science,2023,Byju's,90,74,15.1,7.3,209,No,Bangalore,Good,16,7.8
+BITS Pilani,Tier 1,Civil,2022,ICICI Bank,98,85,23.5,19.1,616,Yes,Mumbai,Good,13,4.4
+LPU Jalandhar,Tier 3,IT,2023,Accenture,77,51,7.3,3.5,247,Yes,Bangalore,Mass,26,3.8
+DY Patil College,Tier 3,Computer Science,2020,Ola,82,31,6.3,4.6,180,Yes,Chennai,Mass,51,1.7
+Manipal University,Tier 2,Data Science,2020,Accenture,91,66,14.9,6.7,483,Yes,Delhi,Mass,25,8.2
+DY Patil College,Tier 3,Data Science,2023,Flipkart,82,37,9.5,2.7,116,No,Kolkata,Top,45,6.8
+IIT Bombay,Tier 1,Civil,2024,Byju's,99,80,39.5,13.3,537,No,Hyderabad,Good,19,26.2
+NIT Trichy,Tier 1,IT,2023,Tech Mahindra,92,85,37.4,26.8,731,Yes,Kolkata,Mass,7,10.6
+IIT Madras,Tier 1,Civil,2021,Byju's,94,82,21.3,25.4,613,Yes,Kolkata,Good,12,-4.1
+NIT Warangal,Tier 1,IT,2021,Infosys,100,88,21.1,17.1,642,No,Kolkata,Mass,12,4.0
+DY Patil College,Tier 3,Data Science,2024,Deloitte,85,54,7.2,4.8,129,Yes,Mumbai,Good,31,2.4
+IIT Delhi,Tier 1,Data Science,2022,Byju's,93,92,27.8,18.4,653,No,Bangalore,Good,1,9.4
+NMIMS Mumbai,Tier 2,IT,2020,Google,88,66,13.2,4.1,377,Yes,Bangalore,Top,22,9.1
+KIIT Bhubaneswar,Tier 2,Electronics,2020,IBM,89,76,11.8,7.2,429,No,Pune,Good,13,4.6
+DY Patil College,Tier 3,Data Science,2022,Accenture,89,42,9.0,3.6,278,Yes,Bangalore,Mass,47,5.4
+NIT Warangal,Tier 1,IT,2023,Microsoft,89,92,31.8,27.4,623,Yes,Bangalore,Top,-3,4.4
+Manipal University,Tier 2,Data Science,2024,Zomato,95,73,17.5,4.5,210,No,Delhi,Good,22,13.0
+NIT Warangal,Tier 1,Civil,2023,Infosys,88,86,28.2,23.8,482,No,Mumbai,Mass,2,4.4
+IIT Delhi,Tier 1,Computer Science,2022,Deloitte,98,80,28.3,16.5,547,No,Chennai,Good,18,11.8
+Symbiosis Pune,Tier 2,Electronics,2024,Flipkart,82,78,15.7,5.9,298,Yes,Chennai,Top,4,9.8
+NMIMS Mumbai,Tier 2,Data Science,2020,Tech Mahindra,95,77,17.1,7.6,440,Yes,Hyderabad,Mass,18,9.5
+IIT Delhi,Tier 1,IT,2020,Wipro,91,82,33.3,33.7,576,Yes,Pune,Mass,9,-0.4
+NMIMS Mumbai,Tier 2,IT,2023,Deloitte,83,57,14.6,9.5,424,No,Delhi,Good,26,5.1
+VIT Vellore,Tier 2,Civil,2021,Accenture,92,72,9.5,6.2,318,No,Bangalore,Mass,20,3.3
+Amity University,Tier 2,Electronics,2022,Microsoft,89,64,16.7,4.9,459,Yes,Chennai,Top,25,11.8
+NIT Trichy,Tier 1,Data Science,2022,Google,94,91,22.8,31.6,512,No,Hyderabad,Top,3,-8.8
+NMIMS Mumbai,Tier 2,IT,2023,Ola,81,66,15.1,6.2,500,Yes,Kolkata,Mass,15,8.9
+DY Patil College,Tier 3,Computer Science,2022,Tech Mahindra,79,60,7.1,3.4,275,Yes,Mumbai,Mass,19,3.7
+Manipal University,Tier 2,MBA,2020,Paytm,84,63,11.1,5.7,373,Yes,Pune,Mass,21,5.4
+Thapar University,Tier 2,Data Science,2023,IBM,86,62,15.7,6.1,439,No,Hyderabad,Good,24,9.6
+NIT Warangal,Tier 1,Computer Science,2020,Amazon,93,86,30.0,34.5,467,No,Kolkata,Top,7,-4.5
+Amity University,Tier 2,IT,2024,Paytm,93,69,14.3,9.2,350,No,Pune,Mass,24,5.1
+BITS Pilani,Tier 1,Computer Science,2024,Cognizant,97,92,21.2,14.0,770,Yes,Mumbai,Mass,5,7.2
+BITS Pilani,Tier 1,Electronics,2021,Google,95,80,21.6,28.7,764,No,Bangalore,Top,15,-7.1
+Manipal University,Tier 2,Data Science,2022,Google,84,63,10.0,6.7,399,Yes,Mumbai,Top,21,3.3
+IIT Bombay,Tier 1,Data Science,2024,Infosys,93,85,34.8,34.8,613,No,Hyderabad,Mass,8,0.0
+BITS Pilani,Tier 1,IT,2022,Ola,99,93,24.8,30.5,744,No,Pune,Mass,6,-5.7
+MIT Pune,Tier 2,Civil,2020,Tech Mahindra,85,71,12.6,5.7,384,Yes,Bangalore,Mass,14,6.9
+Manipal University,Tier 2,Electronics,2023,Byju's,82,58,16.6,8.8,441,Yes,Bangalore,Good,24,7.8
+Amity University,Tier 2,Computer Science,2024,Flipkart,95,72,13.4,9.8,282,Yes,Bangalore,Top,23,3.6
+SRM University,Tier 2,IT,2023,Paytm,90,57,8.1,6.5,306,No,Mumbai,Mass,33,1.6
+BITS Pilani,Tier 1,Electronics,2024,Byju's,98,89,41.8,32.6,544,Yes,Mumbai,Good,9,9.2
+NIT Trichy,Tier 1,Computer Science,2022,Amazon,90,90,24.4,15.2,753,No,Bangalore,Top,0,9.2
+Christ University,Tier 3,IT,2024,HCL,85,60,7.9,4.0,291,Yes,Chennai,Mass,25,3.9
+IIT Delhi,Tier 1,MBA,2024,Zomato,98,83,30.8,14.0,444,No,Delhi,Good,15,16.8
+Chandigarh University,Tier 3,Mechanical,2020,Zomato,76,55,7.1,3.0,270,No,Pune,Good,21,4.1
+Amity University,Tier 2,Civil,2021,Ola,80,71,8.8,6.8,447,No,Bangalore,Mass,9,2.0
+VIT Vellore,Tier 2,Computer Science,2020,Flipkart,94,63,14.0,9.2,266,No,Mumbai,Top,31,4.8
+LPU Jalandhar,Tier 3,MBA,2023,ICICI Bank,83,58,6.2,5.0,144,Yes,Mumbai,Good,25,1.2
+NMIMS Mumbai,Tier 2,Computer Science,2022,Accenture,86,72,13.5,4.4,302,Yes,Pune,Mass,14,9.1
+Symbiosis Pune,Tier 2,Mechanical,2022,Cognizant,85,73,14.2,9.8,280,No,Pune,Mass,12,4.4
+Amity University,Tier 2,Mechanical,2024,IBM,85,63,13.6,8.5,451,No,Delhi,Good,22,5.1
+Amity University,Tier 2,Data Science,2022,Infosys,95,77,16.3,4.5,251,No,Mumbai,Mass,18,11.8
+IIT Bombay,Tier 1,Electronics,2021,Flipkart,100,94,19.3,21.4,612,No,Hyderabad,Top,6,-2.1
+VIT Vellore,Tier 2,Civil,2021,Cognizant,82,67,9.5,9.5,452,No,Hyderabad,Mass,15,0.0
+Christ University,Tier 3,Civil,2024,Cognizant,79,48,8.3,3.5,177,Yes,Delhi,Mass,31,4.8
+MIT Pune,Tier 2,Computer Science,2024,Microsoft,93,70,8.4,7.3,320,No,Pune,Top,23,1.1
+SRM University,Tier 2,Mechanical,2023,Cognizant,93,62,16.5,8.3,307,Yes,Mumbai,Mass,31,8.2
+IIT Madras,Tier 1,Civil,2024,HCL,94,90,36.0,29.4,685,Yes,Pune,Mass,4,6.6
+SRM University,Tier 2,IT,2020,Microsoft,93,69,16.4,4.8,224,No,Mumbai,Top,24,11.6
+NMIMS Mumbai,Tier 2,Civil,2020,Capgemini,95,76,11.0,5.1,209,No,Delhi,Mass,19,5.9
+Lovely Professional University,Tier 3,Computer Science,2020,HDFC Bank,87,44,9.6,3.5,191,No,Kolkata,Good,43,6.1
+Christ University,Tier 3,MBA,2021,Cognizant,75,58,5.2,3.9,166,Yes,Chennai,Mass,17,1.3
+DY Patil College,Tier 3,Data Science,2022,Ola,76,48,7.1,2.6,191,Yes,Bangalore,Mass,28,4.5
+MIT Pune,Tier 2,Data Science,2023,Flipkart,86,55,9.8,9.0,281,No,Delhi,Top,31,0.8
+IIT Bombay,Tier 1,MBA,2024,IBM,99,95,36.1,31.2,489,Yes,Pune,Good,4,4.9
+NIT Trichy,Tier 1,Civil,2023,Capgemini,93,83,34.5,19.0,657,Yes,Pune,Mass,10,15.5
+SRM University,Tier 2,Electronics,2021,Deloitte,80,63,14.9,7.4,216,Yes,Bangalore,Good,17,7.5
+BITS Pilani,Tier 1,Mechanical,2024,Wipro,93,82,34.1,22.7,432,No,Bangalore,Mass,11,11.4
+KIIT Bhubaneswar,Tier 2,MBA,2024,Wipro,86,67,15.9,4.2,372,No,Bangalore,Mass,19,11.7
+SRM University,Tier 2,Computer Science,2021,Capgemini,80,75,9.8,4.0,420,Yes,Pune,Mass,5,5.8
+IIT Delhi,Tier 1,Computer Science,2022,ICICI Bank,98,87,30.3,18.0,458,Yes,Delhi,Good,11,12.3
+NIT Trichy,Tier 1,Mechanical,2024,Flipkart,88,87,33.6,34.0,716,No,Hyderabad,Top,1,-0.4
+Thapar University,Tier 2,Data Science,2022,Tech Mahindra,87,65,17.3,9.0,316,No,Kolkata,Mass,22,8.3
+Manipal University,Tier 2,Mechanical,2021,Deloitte,87,68,8.9,6.8,261,Yes,Bangalore,Good,19,2.1
+NMIMS Mumbai,Tier 2,Mechanical,2023,HDFC Bank,91,66,11.0,7.9,487,No,Mumbai,Good,25,3.1
+MIT Pune,Tier 2,MBA,2024,HCL,89,71,11.7,9.4,314,Yes,Pune,Mass,18,2.3
+Manipal University,Tier 2,Computer Science,2022,Ola,84,72,11.8,6.5,449,Yes,Chennai,Mass,12,5.3
+Thapar University,Tier 2,Mechanical,2024,TCS,83,55,8.7,7.0,332,No,Kolkata,Mass,28,1.7
+Lovely Professional University,Tier 3,MBA,2022,Wipro,87,52,7.1,4.2,187,No,Pune,Mass,35,2.9
+NIT Trichy,Tier 1,Mechanical,2024,Deloitte,96,88,32.9,17.6,581,No,Delhi,Good,8,15.3
+Christ University,Tier 3,Computer Science,2024,Tech Mahindra,93,37,6.5,2.8,296,Yes,Delhi,Mass,56,3.7
+KIIT Bhubaneswar,Tier 2,Computer Science,2024,Wipro,89,64,9.3,5.7,223,No,Bangalore,Mass,25,3.6
+VIT Vellore,Tier 2,Electronics,2023,Byju's,85,57,14.9,10.0,485,Yes,Chennai,Good,28,4.9
+SRM University,Tier 2,Civil,2024,Capgemini,82,67,10.7,4.4,336,Yes,Pune,Mass,15,6.3
+IIT Delhi,Tier 1,IT,2022,Google,88,90,32.2,29.1,477,No,Mumbai,Top,-2,3.1
+Manipal University,Tier 2,Computer Science,2023,IBM,89,57,13.2,7.5,463,Yes,Bangalore,Good,32,5.7
+IIT Bombay,Tier 1,IT,2020,Google,92,85,36.8,25.0,709,Yes,Kolkata,Top,7,11.8
+Lovely Professional University,Tier 3,Electronics,2022,HDFC Bank,89,45,8.1,4.7,271,No,Chennai,Good,44,3.4
+DY Patil College,Tier 3,Civil,2022,Flipkart,91,40,5.5,4.1,126,No,Delhi,Top,51,1.4
+VIT Vellore,Tier 2,MBA,2020,HCL,90,66,15.3,6.9,225,No,Mumbai,Mass,24,8.4
+NMIMS Mumbai,Tier 2,Civil,2023,Zomato,93,61,14.3,8.2,424,No,Delhi,Good,32,6.1
+Manipal University,Tier 2,Civil,2024,HCL,84,73,17.9,4.7,434,Yes,Bangalore,Mass,11,13.2
+IIT Madras,Tier 1,MBA,2022,Byju's,93,88,31.1,23.8,786,No,Mumbai,Good,5,7.3
+MIT Pune,Tier 2,Electronics,2020,Ola,95,60,14.9,7.5,256,Yes,Delhi,Mass,35,7.4
+Thapar University,Tier 2,Mechanical,2024,Cognizant,91,78,17.3,9.1,254,Yes,Pune,Mass,13,8.2
+MIT Pune,Tier 2,Civil,2023,Ola,86,76,17.9,5.0,252,No,Pune,Mass,10,12.9
+NIT Trichy,Tier 1,Civil,2022,HDFC Bank,90,86,25.8,13.3,687,Yes,Chennai,Good,4,12.5
+Symbiosis Pune,Tier 2,Electronics,2024,HCL,92,70,14.1,5.9,221,Yes,Bangalore,Mass,22,8.2
+Lovely Professional University,Tier 3,Mechanical,2024,Infosys,75,53,6.6,4.7,229,No,Mumbai,Mass,22,1.9
+Symbiosis Pune,Tier 2,Civil,2021,Infosys,87,61,13.3,4.8,253,No,Delhi,Mass,26,8.5
+Manipal University,Tier 2,Civil,2020,Accenture,87,62,18.0,5.0,285,No,Chennai,Mass,25,13.0
+MIT Pune,Tier 2,Mechanical,2024,Deloitte,84,78,11.5,5.6,260,No,Delhi,Good,6,5.9
+Christ University,Tier 3,Computer Science,2023,TCS,81,37,5.6,3.5,152,Yes,Pune,Mass,44,2.1
+Symbiosis Pune,Tier 2,Data Science,2021,Accenture,80,63,13.6,9.5,385,Yes,Chennai,Mass,17,4.1
+DY Patil College,Tier 3,MBA,2024,Amazon,93,36,7.6,3.4,140,Yes,Bangalore,Top,57,4.2
+NIT Warangal,Tier 1,Computer Science,2024,Deloitte,96,87,35.1,18.7,772,No,Mumbai,Good,9,16.4
+VIT Vellore,Tier 2,Data Science,2023,Deloitte,85,61,12.9,7.2,349,Yes,Pune,Good,24,5.7
+Manipal University,Tier 2,MBA,2021,TCS,83,62,9.8,9.6,426,No,Pune,Mass,21,0.2
+Christ University,Tier 3,MBA,2021,IBM,86,56,8.0,3.8,295,No,Hyderabad,Good,30,4.2
+BITS Pilani,Tier 1,Data Science,2020,Google,99,91,37.1,29.6,659,Yes,Pune,Top,8,7.5
+Thapar University,Tier 2,Civil,2024,Cognizant,81,59,17.8,5.1,455,Yes,Kolkata,Mass,22,12.7
+KIIT Bhubaneswar,Tier 2,MBA,2020,Zomato,92,58,8.0,4.6,250,Yes,Chennai,Good,34,3.4
+Symbiosis Pune,Tier 2,Data Science,2021,Amazon,88,58,8.2,8.5,278,Yes,Chennai,Top,30,-0.3
+Christ University,Tier 3,IT,2020,Flipkart,92,59,8.1,3.9,265,Yes,Delhi,Top,33,4.2
+DY Patil College,Tier 3,Mechanical,2023,Wipro,94,32,5.6,4.7,193,No,Bangalore,Mass,62,0.9
+IIT Bombay,Tier 1,Mechanical,2022,Tech Mahindra,88,95,40.9,31.0,571,Yes,Kolkata,Mass,-7,9.9
+Symbiosis Pune,Tier 2,IT,2023,Flipkart,81,74,16.0,8.1,270,No,Kolkata,Top,7,7.9
+Symbiosis Pune,Tier 2,Mechanical,2021,Wipro,83,55,18.0,5.8,262,Yes,Kolkata,Mass,28,12.2
+VIT Vellore,Tier 2,Electronics,2023,Tech Mahindra,80,72,12.1,8.1,303,Yes,Pune,Mass,8,4.0
+Manipal University,Tier 2,Data Science,2021,Amazon,81,56,11.3,8.1,424,Yes,Hyderabad,Top,25,3.2
+KIIT Bhubaneswar,Tier 2,Mechanical,2023,Infosys,83,70,13.6,4.6,412,No,Chennai,Mass,13,9.0
+Thapar University,Tier 2,Mechanical,2024,Capgemini,93,66,14.4,7.5,203,Yes,Chennai,Mass,27,6.9
+MIT Pune,Tier 2,Mechanical,2024,Zomato,94,74,8.1,8.9,325,No,Kolkata,Good,20,-0.8
+LPU Jalandhar,Tier 3,MBA,2023,Microsoft,87,40,6.0,2.5,221,No,Kolkata,Top,47,3.5
+LPU Jalandhar,Tier 3,Computer Science,2020,IBM,78,45,6.4,3.8,187,Yes,Pune,Good,33,2.6
+LPU Jalandhar,Tier 3,Electronics,2021,Wipro,92,58,9.0,3.4,173,Yes,Delhi,Mass,34,5.6
+VIT Vellore,Tier 2,Mechanical,2024,Accenture,88,73,11.1,6.9,458,Yes,Mumbai,Mass,15,4.2
+Lovely Professional University,Tier 3,Electronics,2021,TCS,90,57,7.5,3.4,143,Yes,Mumbai,Mass,33,4.1
+Chandigarh University,Tier 3,MBA,2024,Google,79,38,6.6,4.8,121,No,Kolkata,Top,41,1.8
+BITS Pilani,Tier 1,Electronics,2022,HDFC Bank,91,95,18.2,14.4,536,Yes,Mumbai,Good,-4,3.8
+IIT Madras,Tier 1,Electronics,2023,Wipro,99,85,36.5,15.6,590,Yes,Delhi,Mass,14,20.9
+Symbiosis Pune,Tier 2,IT,2024,Cognizant,80,71,11.4,5.3,412,No,Delhi,Mass,9,6.1
+Lovely Professional University,Tier 3,MBA,2023,Ola,84,38,8.6,3.0,192,No,Bangalore,Mass,46,5.6
+Thapar University,Tier 2,Mechanical,2022,Microsoft,93,67,14.2,9.4,325,No,Hyderabad,Top,26,4.8
+MIT Pune,Tier 2,Computer Science,2021,ICICI Bank,83,62,8.3,7.7,277,Yes,Mumbai,Good,21,0.6
+IIT Madras,Tier 1,Computer Science,2023,Deloitte,98,84,22.7,31.1,785,Yes,Kolkata,Good,14,-8.4
+Amity University,Tier 2,Data Science,2024,TCS,88,56,11.3,7.2,471,Yes,Chennai,Mass,32,4.1
+Symbiosis Pune,Tier 2,Computer Science,2022,TCS,84,71,11.4,7.2,415,No,Delhi,Mass,13,4.2
+Amity University,Tier 2,Computer Science,2024,HCL,93,68,14.7,7.3,316,Yes,Mumbai,Mass,25,7.4
+VIT Vellore,Tier 2,Mechanical,2022,Accenture,83,70,17.2,8.5,270,Yes,Chennai,Mass,13,8.7
+NIT Warangal,Tier 1,Computer Science,2022,IBM,96,81,39.5,14.6,619,No,Kolkata,Good,15,24.9
+IIT Bombay,Tier 1,MBA,2024,Cognizant,99,91,35.4,22.6,611,Yes,Bangalore,Mass,8,12.8
+IIT Delhi,Tier 1,MBA,2023,HDFC Bank,97,92,31.0,13.8,609,Yes,Pune,Good,5,17.2
+Amity University,Tier 2,Electronics,2021,Wipro,83,76,14.3,8.9,434,Yes,Hyderabad,Mass,7,5.4
+Chandigarh University,Tier 3,Data Science,2021,Microsoft,84,54,9.5,4.8,232,Yes,Chennai,Top,30,4.7
+Thapar University,Tier 2,IT,2022,Capgemini,83,60,13.4,6.9,385,No,Mumbai,Mass,23,6.5
+IIT Madras,Tier 1,Civil,2024,Wipro,100,94,27.0,19.2,415,Yes,Pune,Mass,6,7.8
+LPU Jalandhar,Tier 3,Computer Science,2022,Accenture,78,33,8.9,3.4,213,Yes,Pune,Mass,45,5.5
+Manipal University,Tier 2,Civil,2021,Accenture,95,77,12.1,8.9,274,No,Bangalore,Mass,18,3.2
+KIIT Bhubaneswar,Tier 2,Civil,2022,HCL,86,71,15.4,9.3,205,Yes,Bangalore,Mass,15,6.1
+VIT Vellore,Tier 2,Civil,2022,Tech Mahindra,86,69,16.4,7.6,464,Yes,Pune,Mass,17,8.8
+Christ University,Tier 3,Electronics,2021,Zomato,83,40,6.5,4.4,117,Yes,Mumbai,Good,43,2.1
+Chandigarh University,Tier 3,MBA,2023,Cognizant,91,52,8.6,3.4,121,Yes,Kolkata,Mass,39,5.2
+Christ University,Tier 3,Computer Science,2022,Capgemini,81,30,6.6,4.3,186,Yes,Pune,Mass,51,2.3
+Amity University,Tier 2,Mechanical,2023,Cognizant,91,55,13.4,4.2,361,Yes,Delhi,Mass,36,9.2
+NIT Warangal,Tier 1,Electronics,2022,Cognizant,99,86,23.6,30.7,605,Yes,Hyderabad,Mass,13,-7.1
+IIT Bombay,Tier 1,Data Science,2024,Wipro,94,92,36.5,17.1,795,No,Delhi,Mass,2,19.4
+NIT Trichy,Tier 1,MBA,2022,ICICI Bank,92,83,39.6,31.7,484,Yes,Chennai,Good,9,7.9
+Manipal University,Tier 2,Data Science,2022,Ola,85,65,16.9,4.9,422,No,Hyderabad,Mass,20,12.0
+Amity University,Tier 2,Mechanical,2020,TCS,81,66,11.5,5.4,231,No,Delhi,Mass,15,6.1
+BITS Pilani,Tier 1,Data Science,2024,Paytm,96,88,44.2,14.9,601,Yes,Delhi,Mass,8,29.3
+Lovely Professional University,Tier 3,MBA,2024,Amazon,90,35,6.4,2.8,294,Yes,Bangalore,Top,55,3.6
+LPU Jalandhar,Tier 3,Computer Science,2023,Deloitte,81,47,5.2,2.7,109,No,Kolkata,Good,34,2.5
+IIT Delhi,Tier 1,Electronics,2023,Tech Mahindra,99,88,44.6,27.9,738,No,Mumbai,Mass,11,16.7
+DY Patil College,Tier 3,Civil,2022,Google,90,37,8.1,4.5,264,Yes,Kolkata,Top,53,3.6
+Amity University,Tier 2,Electronics,2021,Cognizant,90,63,16.4,4.5,277,Yes,Bangalore,Mass,27,11.9
+NIT Trichy,Tier 1,Electronics,2022,IBM,91,95,33.4,29.8,694,Yes,Chennai,Good,-4,3.6
+LPU Jalandhar,Tier 3,Computer Science,2020,Paytm,75,60,6.9,4.4,114,Yes,Delhi,Mass,15,2.5
+NIT Warangal,Tier 1,Civil,2022,Deloitte,88,90,34.1,13.0,723,No,Chennai,Good,-2,21.1
+LPU Jalandhar,Tier 3,Civil,2020,Google,77,41,9.3,2.8,282,No,Kolkata,Top,36,6.5
+Lovely Professional University,Tier 3,IT,2022,Wipro,78,35,8.8,4.5,269,Yes,Pune,Mass,43,4.3
+DY Patil College,Tier 3,IT,2023,Accenture,93,45,8.5,3.8,233,Yes,Delhi,Mass,48,4.7
+Thapar University,Tier 2,MBA,2022,Cognizant,95,68,11.1,4.4,351,No,Pune,Mass,27,6.7
+MIT Pune,Tier 2,Mechanical,2023,Accenture,84,61,8.3,4.7,414,No,Chennai,Mass,23,3.6
+LPU Jalandhar,Tier 3,IT,2021,Ola,77,43,7.1,3.1,202,Yes,Kolkata,Mass,34,4.0
+Thapar University,Tier 2,Data Science,2021,Capgemini,82,77,13.0,4.4,483,No,Kolkata,Mass,5,8.6
+Lovely Professional University,Tier 3,Computer Science,2024,Tech Mahindra,78,54,6.2,4.2,177,Yes,Mumbai,Mass,24,2.0
+Manipal University,Tier 2,Electronics,2022,IBM,88,66,12.5,8.5,360,No,Chennai,Good,22,4.0
+DY Patil College,Tier 3,Data Science,2024,HCL,95,41,9.8,4.5,188,Yes,Chennai,Mass,54,5.3
+LPU Jalandhar,Tier 3,Civil,2022,Cognizant,82,57,6.1,4.8,102,Yes,Hyderabad,Mass,25,1.3
+BITS Pilani,Tier 1,Electronics,2021,Microsoft,95,92,26.2,16.7,543,No,Hyderabad,Top,3,9.5
+Chandigarh University,Tier 3,Computer Science,2020,Flipkart,84,38,5.6,4.8,235,No,Delhi,Top,46,0.8
+LPU Jalandhar,Tier 3,Data Science,2024,Wipro,83,44,8.9,3.0,256,Yes,Delhi,Mass,39,5.9
+SRM University,Tier 2,Electronics,2024,Microsoft,94,60,15.8,6.1,275,Yes,Kolkata,Top,34,9.7
+Amity University,Tier 2,Civil,2021,Byju's,81,73,17.1,4.5,406,Yes,Hyderabad,Good,8,12.6
+SRM University,Tier 2,IT,2021,Paytm,83,59,12.4,9.1,428,No,Chennai,Mass,24,3.3
+Lovely Professional University,Tier 3,Data Science,2020,Paytm,80,48,5.1,4.9,264,No,Chennai,Mass,32,0.2
+Chandigarh University,Tier 3,Mechanical,2024,Paytm,76,51,7.4,4.9,152,No,Delhi,Mass,25,2.5
+Amity University,Tier 2,Data Science,2021,Zomato,89,62,13.0,6.1,478,Yes,Delhi,Good,27,6.9
+SRM University,Tier 2,Civil,2021,TCS,91,58,9.9,5.0,426,Yes,Mumbai,Mass,33,4.9
+LPU Jalandhar,Tier 3,Data Science,2020,Zomato,85,53,9.6,3.8,278,No,Delhi,Good,32,5.8
+IIT Madras,Tier 1,Data Science,2020,Google,94,88,37.8,28.8,576,Yes,Pune,Top,6,9.0
+Symbiosis Pune,Tier 2,Civil,2023,ICICI Bank,83,62,13.2,5.5,407,No,Mumbai,Good,21,7.7
+Amity University,Tier 2,Civil,2022,Paytm,83,72,15.8,7.4,301,No,Bangalore,Mass,11,8.4
+SRM University,Tier 2,MBA,2023,ICICI Bank,81,68,9.4,4.6,354,Yes,Delhi,Good,13,4.8
+MIT Pune,Tier 2,MBA,2020,Google,80,67,16.7,7.5,243,No,Delhi,Top,13,9.2
+MIT Pune,Tier 2,Civil,2021,Capgemini,84,61,16.2,4.1,218,Yes,Pune,Mass,23,12.1
+DY Patil College,Tier 3,Computer Science,2020,Zomato,95,34,9.7,3.0,237,No,Mumbai,Good,61,6.7
+IIT Madras,Tier 1,Civil,2024,Infosys,90,84,36.3,16.4,571,No,Hyderabad,Mass,6,19.9
+NIT Warangal,Tier 1,MBA,2021,Microsoft,93,95,21.6,18.5,599,Yes,Delhi,Top,-2,3.1
+NIT Warangal,Tier 1,Data Science,2023,HDFC Bank,93,80,37.6,32.7,771,No,Mumbai,Good,13,4.9
+Amity University,Tier 2,MBA,2023,Capgemini,94,60,12.6,7.2,264,Yes,Kolkata,Mass,34,5.4
+Christ University,Tier 3,Electronics,2023,Accenture,94,43,8.6,4.9,233,No,Mumbai,Mass,51,3.7
+NIT Warangal,Tier 1,Computer Science,2021,Microsoft,92,95,32.1,14.3,676,No,Pune,Top,-3,17.8
+VIT Vellore,Tier 2,IT,2022,HDFC Bank,82,59,8.0,5.3,345,Yes,Pune,Good,23,2.7
+IIT Madras,Tier 1,Electronics,2022,Paytm,93,90,43.2,23.6,509,Yes,Hyderabad,Mass,3,19.6
+Manipal University,Tier 2,MBA,2022,Wipro,90,70,14.9,8.2,247,Yes,Bangalore,Mass,20,6.7
+Manipal University,Tier 2,Data Science,2020,ICICI Bank,85,64,13.9,6.2,461,Yes,Chennai,Good,21,7.7
+MIT Pune,Tier 2,Electronics,2020,TCS,83,63,8.9,7.5,482,Yes,Chennai,Mass,20,1.4
+DY Patil College,Tier 3,Electronics,2024,Tech Mahindra,87,47,7.3,3.6,179,No,Delhi,Mass,40,3.7
+LPU Jalandhar,Tier 3,Electronics,2021,HCL,87,57,5.2,4.9,233,Yes,Delhi,Mass,30,0.3
+Manipal University,Tier 2,Computer Science,2024,Cognizant,94,73,13.2,5.1,374,No,Bangalore,Mass,21,8.1
+IIT Delhi,Tier 1,IT,2020,Capgemini,92,81,35.8,20.2,787,Yes,Pune,Mass,11,15.6
+VIT Vellore,Tier 2,Data Science,2021,Ola,92,67,11.1,6.3,281,Yes,Pune,Mass,25,4.8
+Manipal University,Tier 2,IT,2023,IBM,95,58,13.8,5.3,211,Yes,Mumbai,Good,37,8.5
+Christ University,Tier 3,Civil,2021,Tech Mahindra,88,52,6.6,3.1,107,Yes,Hyderabad,Mass,36,3.5
+KIIT Bhubaneswar,Tier 2,MBA,2020,Byju's,85,60,16.9,4.7,476,No,Pune,Good,25,12.2
+IIT Bombay,Tier 1,Mechanical,2023,Amazon,89,81,26.7,34.6,703,No,Chennai,Top,8,-7.9
+KIIT Bhubaneswar,Tier 2,Computer Science,2023,HDFC Bank,84,61,9.9,4.7,332,No,Mumbai,Good,23,5.2
+Christ University,Tier 3,IT,2021,Wipro,76,56,6.4,2.8,161,Yes,Bangalore,Mass,20,3.6
+Chandigarh University,Tier 3,MBA,2022,TCS,80,38,6.6,2.8,298,Yes,Mumbai,Mass,42,3.8
+IIT Bombay,Tier 1,MBA,2020,Ola,89,95,29.9,29.5,555,No,Bangalore,Mass,-6,0.4
+NMIMS Mumbai,Tier 2,Computer Science,2020,Wipro,93,75,9.2,8.2,416,Yes,Bangalore,Mass,18,1.0
+Symbiosis Pune,Tier 2,Computer Science,2022,TCS,95,58,9.5,7.3,458,Yes,Bangalore,Mass,37,2.2
+Christ University,Tier 3,MBA,2024,Flipkart,93,44,6.4,2.6,128,Yes,Bangalore,Top,49,3.8
+Manipal University,Tier 2,Civil,2024,Google,94,78,8.2,6.0,230,No,Chennai,Top,16,2.2
+DY Patil College,Tier 3,IT,2020,Infosys,80,40,8.1,2.8,195,No,Pune,Mass,40,5.3
+DY Patil College,Tier 3,Mechanical,2022,Infosys,94,38,7.6,3.2,166,Yes,Delhi,Mass,56,4.4
+Thapar University,Tier 2,Mechanical,2022,Capgemini,92,66,10.1,7.6,459,No,Bangalore,Mass,26,2.5
+Amity University,Tier 2,Mechanical,2023,ICICI Bank,91,66,11.5,5.9,381,No,Mumbai,Good,25,5.6
+Chandigarh University,Tier 3,Electronics,2024,Zomato,94,47,6.6,4.9,131,Yes,Delhi,Good,47,1.7
+Amity University,Tier 2,IT,2024,ICICI Bank,80,72,9.4,6.7,224,No,Mumbai,Good,8,2.7
+SRM University,Tier 2,Electronics,2023,IBM,84,63,15.0,7.3,263,No,Mumbai,Good,21,7.7
+Manipal University,Tier 2,Electronics,2021,IBM,95,66,10.8,5.7,429,Yes,Mumbai,Good,29,5.1
+Chandigarh University,Tier 3,MBA,2024,Capgemini,90,30,6.2,4.6,176,Yes,Chennai,Mass,60,1.6
+IIT Bombay,Tier 1,Electronics,2023,Wipro,89,93,19.9,16.3,693,No,Chennai,Mass,-4,3.6
+Christ University,Tier 3,Data Science,2022,Byju's,88,33,8.1,2.7,288,No,Bangalore,Good,55,5.4
+MIT Pune,Tier 2,Civil,2021,Byju's,94,66,11.4,9.0,202,Yes,Delhi,Good,28,2.4
+Christ University,Tier 3,Civil,2020,Paytm,76,57,7.2,3.7,216,Yes,Bangalore,Mass,19,3.5
+BITS Pilani,Tier 1,Computer Science,2022,Cognizant,89,86,21.5,27.6,573,Yes,Pune,Mass,3,-6.1
+LPU Jalandhar,Tier 3,Computer Science,2021,Flipkart,83,48,7.4,2.9,160,Yes,Bangalore,Top,35,4.5
+NIT Warangal,Tier 1,IT,2023,Wipro,98,85,36.2,35.0,781,Yes,Hyderabad,Mass,13,1.2
+Thapar University,Tier 2,IT,2022,Zomato,90,64,9.1,6.9,497,No,Mumbai,Good,26,2.2
+DY Patil College,Tier 3,Data Science,2021,Wipro,75,41,5.3,2.8,244,No,Pune,Mass,34,2.5
+IIT Bombay,Tier 1,Civil,2020,ICICI Bank,99,90,29.5,22.1,765,Yes,Delhi,Good,9,7.4
+Christ University,Tier 3,Computer Science,2022,Google,91,51,5.9,4.1,260,No,Bangalore,Top,40,1.8
+KIIT Bhubaneswar,Tier 2,MBA,2022,Cognizant,87,71,14.0,4.5,473,Yes,Pune,Mass,16,9.5
+KIIT Bhubaneswar,Tier 2,Computer Science,2024,Byju's,90,70,13.9,4.9,319,Yes,Bangalore,Good,20,9.0
+IIT Bombay,Tier 1,Electronics,2021,HCL,96,94,40.6,21.2,579,No,Bangalore,Mass,2,19.4
+IIT Madras,Tier 1,Mechanical,2021,Capgemini,96,82,36.9,25.6,553,Yes,Bangalore,Mass,14,11.3
+Manipal University,Tier 2,MBA,2024,Ola,83,67,14.2,4.6,345,Yes,Mumbai,Mass,16,9.6
+NIT Warangal,Tier 1,Mechanical,2023,Wipro,94,89,26.4,33.3,741,Yes,Mumbai,Mass,5,-6.9
+LPU Jalandhar,Tier 3,Mechanical,2023,Zomato,82,44,9.1,4.9,300,Yes,Chennai,Good,38,4.2
+BITS Pilani,Tier 1,Civil,2024,IBM,95,84,37.2,13.5,766,Yes,Mumbai,Good,11,23.7
+IIT Delhi,Tier 1,Mechanical,2022,Microsoft,93,85,36.1,34.4,693,Yes,Chennai,Top,8,1.7
+SRM University,Tier 2,Mechanical,2020,Infosys,92,75,13.3,6.0,271,Yes,Hyderabad,Mass,17,7.3
+Christ University,Tier 3,Electronics,2023,Microsoft,79,55,9.9,4.0,282,Yes,Kolkata,Top,24,5.9
+MIT Pune,Tier 2,IT,2020,Wipro,81,65,15.6,9.9,393,Yes,Kolkata,Mass,16,5.7
+VIT Vellore,Tier 2,Data Science,2021,IBM,80,68,12.7,4.7,466,Yes,Delhi,Good,12,8.0
+LPU Jalandhar,Tier 3,Civil,2021,Accenture,95,50,5.7,4.6,288,Yes,Bangalore,Mass,45,1.1
+MIT Pune,Tier 2,Computer Science,2023,Deloitte,85,74,16.1,8.4,326,No,Bangalore,Good,11,7.7
+MIT Pune,Tier 2,Electronics,2022,Paytm,95,73,17.2,5.7,253,No,Chennai,Mass,22,11.5
+Christ University,Tier 3,Mechanical,2021,Paytm,90,42,7.3,4.3,183,No,Kolkata,Mass,48,3.0
+SRM University,Tier 2,Computer Science,2020,Infosys,85,57,12.6,7.5,464,Yes,Bangalore,Mass,28,5.1
+Manipal University,Tier 2,Electronics,2022,Zomato,82,57,14.8,5.6,498,Yes,Chennai,Good,25,9.2
+SRM University,Tier 2,MBA,2023,Amazon,95,60,15.1,8.7,298,Yes,Kolkata,Top,35,6.4
+IIT Madras,Tier 1,MBA,2021,Accenture,93,90,30.6,26.8,798,No,Hyderabad,Mass,3,3.8
+Chandigarh University,Tier 3,Civil,2023,TCS,82,37,6.2,3.5,192,Yes,Hyderabad,Mass,45,2.7
+IIT Bombay,Tier 1,Mechanical,2022,Cognizant,93,90,24.0,22.9,632,Yes,Hyderabad,Mass,3,1.1
+DY Patil College,Tier 3,Civil,2022,TCS,83,40,9.3,4.0,125,No,Bangalore,Mass,43,5.3
+IIT Delhi,Tier 1,MBA,2022,Amazon,88,89,34.7,21.3,475,No,Delhi,Top,-1,13.4
+NMIMS Mumbai,Tier 2,Electronics,2024,HDFC Bank,87,77,17.1,6.9,417,No,Chennai,Good,10,10.2
+Amity University,Tier 2,Computer Science,2024,Tech Mahindra,92,63,11.9,5.7,410,Yes,Bangalore,Mass,29,6.2
+IIT Madras,Tier 1,IT,2020,ICICI Bank,94,92,36.9,29.7,441,No,Delhi,Good,2,7.2
+IIT Delhi,Tier 1,Mechanical,2022,ICICI Bank,91,88,36.0,14.5,447,No,Hyderabad,Good,3,21.5
+IIT Bombay,Tier 1,Civil,2022,Flipkart,89,94,39.3,17.8,431,Yes,Pune,Top,-5,21.5
+Amity University,Tier 2,Computer Science,2021,Amazon,94,66,16.8,7.0,417,No,Mumbai,Top,28,9.8
+VIT Vellore,Tier 2,Computer Science,2020,Tech Mahindra,94,78,12.5,7.8,266,No,Mumbai,Mass,16,4.7
+IIT Bombay,Tier 1,IT,2020,Cognizant,100,94,18.8,15.1,643,No,Delhi,Mass,6,3.7
+Thapar University,Tier 2,Electronics,2023,Flipkart,94,68,12.8,4.6,309,Yes,Chennai,Top,26,8.2
+NIT Warangal,Tier 1,IT,2022,Accenture,89,85,27.5,13.2,628,No,Chennai,Mass,4,14.3
+Amity University,Tier 2,Data Science,2021,TCS,95,60,12.6,4.4,239,No,Hyderabad,Mass,35,8.2
+NIT Warangal,Tier 1,IT,2023,HCL,95,80,22.6,27.6,589,No,Mumbai,Mass,15,-5.0
+Chandigarh University,Tier 3,Data Science,2024,IBM,85,34,8.8,4.9,273,No,Mumbai,Good,51,3.9
+NIT Trichy,Tier 1,Electronics,2022,Flipkart,89,87,34.3,20.8,669,Yes,Hyderabad,Top,2,13.5
+KIIT Bhubaneswar,Tier 2,Electronics,2020,ICICI Bank,95,76,9.3,8.1,406,No,Chennai,Good,19,1.2
+VIT Vellore,Tier 2,Electronics,2022,Wipro,80,63,9.0,4.9,486,Yes,Kolkata,Mass,17,4.1
+LPU Jalandhar,Tier 3,Computer Science,2022,Flipkart,78,60,9.1,4.1,232,No,Delhi,Top,18,5.0
+SRM University,Tier 2,Computer Science,2024,Ola,92,78,16.0,4.6,402,No,Delhi,Mass,14,11.4
+NMIMS Mumbai,Tier 2,Mechanical,2021,Wipro,93,77,11.3,4.5,335,Yes,Chennai,Mass,16,6.8
+BITS Pilani,Tier 1,MBA,2021,HDFC Bank,88,82,35.5,29.3,699,No,Pune,Good,6,6.2
+Thapar University,Tier 2,Mechanical,2021,Deloitte,80,61,15.9,8.6,455,Yes,Mumbai,Good,19,7.3
+Thapar University,Tier 2,IT,2023,ICICI Bank,82,60,13.3,8.8,416,Yes,Mumbai,Good,22,4.5
+NIT Trichy,Tier 1,IT,2021,Tech Mahindra,100,92,28.8,16.6,625,No,Hyderabad,Mass,8,12.2
+BITS Pilani,Tier 1,Mechanical,2023,Infosys,97,83,29.2,27.2,752,No,Hyderabad,Mass,14,2.0
+Symbiosis Pune,Tier 2,Civil,2024,HDFC Bank,89,58,14.2,6.9,450,No,Bangalore,Good,31,7.3
+NIT Trichy,Tier 1,MBA,2022,Ola,96,82,32.8,18.0,774,No,Bangalore,Mass,14,14.8
+KIIT Bhubaneswar,Tier 2,IT,2023,Amazon,86,70,17.7,6.1,413,No,Chennai,Top,16,11.6
+IIT Bombay,Tier 1,Civil,2024,Tech Mahindra,98,81,28.4,31.8,483,No,Pune,Mass,17,-3.4
+Symbiosis Pune,Tier 2,Civil,2023,Amazon,94,55,11.4,7.3,273,No,Kolkata,Top,39,4.1
+KIIT Bhubaneswar,Tier 2,Data Science,2024,Flipkart,90,67,16.1,9.7,458,No,Delhi,Top,23,6.4
+Christ University,Tier 3,MBA,2021,Accenture,86,46,8.0,2.6,132,Yes,Hyderabad,Mass,40,5.4
+Christ University,Tier 3,Data Science,2021,Ola,76,54,8.9,3.6,224,No,Chennai,Mass,22,5.3
+VIT Vellore,Tier 2,Electronics,2024,Accenture,87,57,12.4,9.5,434,Yes,Delhi,Mass,30,2.9
+IIT Madras,Tier 1,Computer Science,2020,Microsoft,95,83,39.3,20.8,466,No,Mumbai,Top,12,18.5
+KIIT Bhubaneswar,Tier 2,Mechanical,2024,ICICI Bank,90,63,13.4,5.9,462,Yes,Delhi,Good,27,7.5
+Amity University,Tier 2,Data Science,2023,TCS,95,74,10.4,6.3,470,Yes,Delhi,Mass,21,4.1
+NIT Trichy,Tier 1,MBA,2024,Infosys,99,84,35.9,22.6,460,Yes,Pune,Mass,15,13.3
+Symbiosis Pune,Tier 2,Computer Science,2022,TCS,91,57,8.8,4.2,308,Yes,Hyderabad,Mass,34,4.6
+Thapar University,Tier 2,Mechanical,2020,Microsoft,94,75,17.3,7.3,433,Yes,Chennai,Top,19,10.0
+NIT Trichy,Tier 1,Computer Science,2024,Infosys,89,92,33.5,31.8,642,No,Bangalore,Mass,-3,1.7
+KIIT Bhubaneswar,Tier 2,Mechanical,2020,HDFC Bank,83,64,12.9,5.8,216,No,Kolkata,Good,19,7.1
+IIT Delhi,Tier 1,Computer Science,2020,Tech Mahindra,100,87,34.0,28.2,782,No,Kolkata,Mass,13,5.8
+NMIMS Mumbai,Tier 2,Data Science,2024,Capgemini,87,62,12.6,6.9,280,No,Kolkata,Mass,25,5.7
+DY Patil College,Tier 3,Electronics,2024,Cognizant,75,53,7.8,2.8,243,No,Hyderabad,Mass,22,5.0
+Manipal University,Tier 2,Civil,2021,Amazon,90,64,16.2,8.3,389,No,Bangalore,Top,26,7.9
+NMIMS Mumbai,Tier 2,Mechanical,2024,Infosys,91,69,9.8,6.9,260,No,Bangalore,Mass,22,2.9
+IIT Madras,Tier 1,Civil,2024,Byju's,98,84,43.8,14.5,708,No,Pune,Good,14,29.3
+Lovely Professional University,Tier 3,Mechanical,2021,IBM,84,34,5.3,4.2,204,No,Chennai,Good,50,1.1
+MIT Pune,Tier 2,MBA,2021,Microsoft,91,71,9.1,8.0,256,Yes,Chennai,Top,20,1.1
+IIT Bombay,Tier 1,MBA,2022,HCL,99,85,40.0,27.8,461,No,Mumbai,Mass,14,12.2
+Manipal University,Tier 2,Mechanical,2024,Microsoft,83,55,15.7,7.4,389,Yes,Pune,Top,28,8.3
+Chandigarh University,Tier 3,Electronics,2023,IBM,76,31,6.9,3.7,246,Yes,Mumbai,Good,45,3.2
+NIT Trichy,Tier 1,Computer Science,2020,HCL,90,91,31.3,31.7,548,No,Pune,Mass,-1,-0.4
+Manipal University,Tier 2,Mechanical,2021,Flipkart,95,65,14.6,7.0,220,Yes,Pune,Top,30,7.6
+NMIMS Mumbai,Tier 2,Computer Science,2024,Wipro,84,70,8.9,6.3,467,Yes,Hyderabad,Mass,14,2.6
+LPU Jalandhar,Tier 3,Electronics,2023,Ola,88,44,9.1,3.7,139,No,Hyderabad,Mass,44,5.4
+NIT Warangal,Tier 1,IT,2020,Tech Mahindra,89,88,42.0,34.3,460,No,Kolkata,Mass,1,7.7
+Manipal University,Tier 2,Data Science,2024,Accenture,88,72,17.0,7.7,390,No,Mumbai,Mass,16,9.3
+BITS Pilani,Tier 1,Civil,2023,ICICI Bank,97,94,35.2,20.1,556,No,Delhi,Good,3,15.1
+Lovely Professional University,Tier 3,Mechanical,2020,Infosys,81,34,5.0,4.9,195,No,Hyderabad,Mass,47,0.1
+SRM University,Tier 2,Data Science,2023,Amazon,86,77,9.5,5.9,355,Yes,Bangalore,Top,9,3.6
+Thapar University,Tier 2,MBA,2021,Microsoft,83,72,9.5,4.2,350,No,Chennai,Top,11,5.3
+DY Patil College,Tier 3,Electronics,2024,ICICI Bank,87,35,7.7,2.6,224,No,Delhi,Good,52,5.1
+Chandigarh University,Tier 3,Computer Science,2023,Infosys,81,48,6.9,4.6,107,Yes,Bangalore,Mass,33,2.3
+LPU Jalandhar,Tier 3,Mechanical,2023,Capgemini,89,49,7.9,3.4,136,Yes,Mumbai,Mass,40,4.5
+Manipal University,Tier 2,Data Science,2024,Wipro,86,69,10.0,8.5,272,No,Hyderabad,Mass,17,1.5
+KIIT Bhubaneswar,Tier 2,Computer Science,2020,Deloitte,90,75,14.8,4.2,415,Yes,Mumbai,Good,15,10.6
+SRM University,Tier 2,IT,2024,Zomato,83,78,11.2,9.3,224,No,Kolkata,Good,5,1.9
+MIT Pune,Tier 2,Mechanical,2023,Zomato,93,75,13.7,6.0,356,Yes,Chennai,Good,18,7.7
+Amity University,Tier 2,Civil,2022,HCL,81,73,17.1,4.6,345,Yes,Delhi,Mass,8,12.5
+IIT Madras,Tier 1,Mechanical,2020,Wipro,98,93,26.2,19.9,510,No,Chennai,Mass,5,6.3
+SRM University,Tier 2,Civil,2023,Byju's,83,71,17.4,6.1,293,No,Kolkata,Good,12,11.3
+LPU Jalandhar,Tier 3,Computer Science,2022,Deloitte,89,50,7.2,3.4,289,Yes,Pune,Good,39,3.8
+Amity University,Tier 2,Mechanical,2020,TCS,94,75,17.8,8.0,450,No,Pune,Mass,19,9.8
+LPU Jalandhar,Tier 3,Data Science,2021,Tech Mahindra,93,47,6.7,3.1,100,Yes,Chennai,Mass,46,3.6
+KIIT Bhubaneswar,Tier 2,Electronics,2024,Google,84,64,8.9,7.9,262,Yes,Hyderabad,Top,20,1.0
+Thapar University,Tier 2,MBA,2020,Zomato,95,66,8.1,7.6,480,Yes,Kolkata,Good,29,0.5
+Christ University,Tier 3,Electronics,2020,Ola,75,45,9.9,4.8,189,Yes,Hyderabad,Mass,30,5.1
+MIT Pune,Tier 2,IT,2023,Zomato,81,72,12.0,4.4,234,Yes,Mumbai,Good,9,7.6
+IIT Bombay,Tier 1,Electronics,2022,Paytm,96,87,21.4,19.0,422,No,Delhi,Mass,9,2.4
+Chandigarh University,Tier 3,Data Science,2020,Microsoft,88,55,6.5,3.3,206,No,Pune,Top,33,3.2
+MIT Pune,Tier 2,IT,2024,Deloitte,95,57,11.7,4.1,446,Yes,Kolkata,Good,38,7.6
+BITS Pilani,Tier 1,Computer Science,2020,Tech Mahindra,96,94,32.8,19.5,693,Yes,Hyderabad,Mass,2,13.3
+Chandigarh University,Tier 3,Civil,2020,Ola,80,39,5.3,3.7,179,No,Pune,Mass,41,1.6
+VIT Vellore,Tier 2,MBA,2023,HDFC Bank,85,66,15.0,9.2,489,Yes,Hyderabad,Good,19,5.8
+NMIMS Mumbai,Tier 2,Computer Science,2020,Google,84,68,16.2,7.4,431,No,Kolkata,Top,16,8.8
+SRM University,Tier 2,Civil,2022,Byju's,83,63,11.6,9.4,372,No,Pune,Good,20,2.2
+MIT Pune,Tier 2,Civil,2023,Microsoft,92,59,16.6,5.6,393,No,Pune,Top,33,11.0
+SRM University,Tier 2,IT,2021,Cognizant,90,64,16.7,8.2,443,No,Hyderabad,Mass,26,8.5
+Thapar University,Tier 2,Data Science,2021,TCS,92,55,10.4,7.5,267,No,Bangalore,Mass,37,2.9
+SRM University,Tier 2,Electronics,2023,IBM,93,55,15.0,9.9,270,No,Delhi,Good,38,5.1
+DY Patil College,Tier 3,Electronics,2022,TCS,94,46,7.0,3.4,229,Yes,Delhi,Mass,48,3.6
+IIT Bombay,Tier 1,MBA,2023,Microsoft,99,84,26.6,21.0,725,Yes,Mumbai,Top,15,5.6
+Lovely Professional University,Tier 3,Data Science,2023,Byju's,82,41,6.9,3.9,217,No,Delhi,Good,41,3.0
+VIT Vellore,Tier 2,MBA,2023,Tech Mahindra,88,64,11.8,8.8,430,Yes,Hyderabad,Mass,24,3.0
+IIT Madras,Tier 1,Data Science,2023,TCS,94,95,32.7,14.3,741,No,Delhi,Mass,-1,18.4
+Amity University,Tier 2,IT,2020,HCL,90,72,14.6,8.1,429,Yes,Hyderabad,Mass,18,6.5
+Manipal University,Tier 2,IT,2024,TCS,89,55,12.7,6.0,276,No,Chennai,Mass,34,6.7
+Chandigarh University,Tier 3,Computer Science,2021,Capgemini,89,52,5.9,3.8,286,No,Mumbai,Mass,37,2.1
+DY Patil College,Tier 3,IT,2022,Zomato,79,59,6.9,4.4,183,Yes,Kolkata,Good,20,2.5
+Amity University,Tier 2,Electronics,2020,Accenture,84,70,17.2,6.0,245,Yes,Hyderabad,Mass,14,11.2
+Chandigarh University,Tier 3,IT,2021,Google,88,60,9.2,4.0,259,No,Pune,Top,28,5.2
+Chandigarh University,Tier 3,IT,2024,ICICI Bank,94,54,5.8,3.4,270,Yes,Hyderabad,Good,40,2.4
+LPU Jalandhar,Tier 3,Civil,2023,Microsoft,91,45,10.0,3.6,259,Yes,Chennai,Top,46,6.4
+IIT Bombay,Tier 1,IT,2024,IBM,92,89,36.1,23.4,609,Yes,Chennai,Good,3,12.7
+IIT Madras,Tier 1,Data Science,2021,HDFC Bank,99,80,21.6,31.5,598,No,Hyderabad,Good,19,-9.9
+Symbiosis Pune,Tier 2,Data Science,2021,Infosys,90,68,8.7,8.7,319,No,Bangalore,Mass,22,0.0
+Amity University,Tier 2,MBA,2020,Cognizant,86,64,8.2,9.0,402,No,Bangalore,Mass,22,-0.8
+Christ University,Tier 3,Computer Science,2020,Flipkart,81,49,8.6,3.8,186,No,Kolkata,Top,32,4.8
+Amity University,Tier 2,IT,2022,Wipro,86,62,12.9,5.7,476,Yes,Delhi,Mass,24,7.2
+Symbiosis Pune,Tier 2,Data Science,2023,Infosys,89,55,12.4,4.3,223,Yes,Bangalore,Mass,34,8.1
+KIIT Bhubaneswar,Tier 2,MBA,2024,Microsoft,91,72,17.9,10.0,426,No,Chennai,Top,19,7.9
+NMIMS Mumbai,Tier 2,Mechanical,2023,ICICI Bank,84,66,8.8,6.4,342,Yes,Bangalore,Good,18,2.4
+Chandigarh University,Tier 3,Mechanical,2024,IBM,95,36,8.2,3.1,265,Yes,Hyderabad,Good,59,5.1
+DY Patil College,Tier 3,Data Science,2023,Tech Mahindra,80,43,7.1,4.4,122,Yes,Mumbai,Mass,37,2.7
+Lovely Professional University,Tier 3,Civil,2021,Deloitte,91,58,7.3,2.7,142,No,Delhi,Good,33,4.6
+NMIMS Mumbai,Tier 2,Data Science,2021,Wipro,90,72,15.9,9.1,212,Yes,Delhi,Mass,18,6.8
+Manipal University,Tier 2,Civil,2023,Ola,83,68,14.0,4.6,492,Yes,Mumbai,Mass,15,9.4
+DY Patil College,Tier 3,Mechanical,2022,Accenture,86,42,7.1,3.3,261,No,Hyderabad,Mass,44,3.8
+MIT Pune,Tier 2,MBA,2021,ICICI Bank,95,62,9.8,4.4,358,Yes,Delhi,Good,33,5.4
+NMIMS Mumbai,Tier 2,Civil,2022,Cognizant,93,60,13.1,8.8,487,Yes,Bangalore,Mass,33,4.3
+LPU Jalandhar,Tier 3,MBA,2021,Capgemini,92,52,7.8,3.7,265,Yes,Mumbai,Mass,40,4.1
+SRM University,Tier 2,MBA,2020,Wipro,89,78,12.5,5.3,263,Yes,Chennai,Mass,11,7.2
+Symbiosis Pune,Tier 2,Civil,2020,Ola,93,75,11.6,8.8,486,Yes,Delhi,Mass,18,2.8
+SRM University,Tier 2,Electronics,2023,Ola,80,67,9.9,7.9,243,Yes,Bangalore,Mass,13,2.0
+Amity University,Tier 2,Data Science,2024,Infosys,83,67,14.0,5.8,298,No,Delhi,Mass,16,8.2
+NIT Trichy,Tier 1,MBA,2020,IBM,88,87,33.6,30.5,716,No,Bangalore,Good,1,3.1
+VIT Vellore,Tier 2,Electronics,2021,Cognizant,92,63,16.5,6.6,477,No,Kolkata,Mass,29,9.9
+MIT Pune,Tier 2,IT,2021,Microsoft,84,57,10.4,7.2,495,Yes,Kolkata,Top,27,3.2
+NIT Trichy,Tier 1,Mechanical,2020,Zomato,88,93,31.5,16.6,787,Yes,Mumbai,Good,-5,14.9
+DY Patil College,Tier 3,Computer Science,2020,Flipkart,76,50,7.1,3.5,113,Yes,Chennai,Top,26,3.6
+BITS Pilani,Tier 1,Mechanical,2024,HCL,91,87,32.7,26.4,691,No,Delhi,Mass,4,6.3
+VIT Vellore,Tier 2,Mechanical,2020,Capgemini,88,71,11.7,6.7,467,Yes,Kolkata,Mass,17,5.0
+VIT Vellore,Tier 2,MBA,2023,HCL,85,74,17.8,8.6,296,No,Delhi,Mass,11,9.2
+Chandigarh University,Tier 3,Electronics,2024,HCL,84,55,7.8,3.0,292,Yes,Hyderabad,Mass,29,4.8
+SRM University,Tier 2,Data Science,2020,Deloitte,88,77,15.0,4.1,443,No,Mumbai,Good,11,10.9
+KIIT Bhubaneswar,Tier 2,Electronics,2021,Flipkart,84,76,9.1,8.2,457,Yes,Mumbai,Top,8,0.9
+Lovely Professional University,Tier 3,Civil,2020,Microsoft,76,38,7.4,4.7,104,No,Chennai,Top,38,2.7
+Thapar University,Tier 2,Computer Science,2023,Wipro,89,64,14.9,7.5,261,Yes,Bangalore,Mass,25,7.4
+Symbiosis Pune,Tier 2,Electronics,2023,Google,86,75,9.4,5.3,472,Yes,Chennai,Top,11,4.1
+NIT Trichy,Tier 1,Civil,2021,Cognizant,100,88,37.7,34.1,492,No,Hyderabad,Mass,12,3.6
+VIT Vellore,Tier 2,Computer Science,2024,Ola,81,68,17.8,8.5,209,No,Bangalore,Mass,13,9.3
+Symbiosis Pune,Tier 2,Electronics,2021,Accenture,91,61,17.8,6.8,340,Yes,Bangalore,Mass,30,11.0
+Amity University,Tier 2,Mechanical,2020,Cognizant,94,57,15.8,9.6,305,Yes,Mumbai,Mass,37,6.2
+NMIMS Mumbai,Tier 2,Mechanical,2021,Accenture,83,60,12.6,7.2,325,Yes,Chennai,Mass,23,5.4
+BITS Pilani,Tier 1,Computer Science,2024,Amazon,97,84,20.1,26.1,761,No,Hyderabad,Top,13,-6.0
+Symbiosis Pune,Tier 2,Computer Science,2022,Deloitte,87,64,16.9,8.6,496,Yes,Bangalore,Good,23,8.3
+IIT Bombay,Tier 1,Electronics,2021,Deloitte,99,83,20.4,22.0,627,Yes,Chennai,Good,16,-1.6
+DY Patil College,Tier 3,Data Science,2024,HCL,95,50,7.4,3.9,121,Yes,Delhi,Mass,45,3.5
+NIT Warangal,Tier 1,Electronics,2022,IBM,96,94,38.0,26.4,673,Yes,Pune,Good,2,11.6
+SRM University,Tier 2,Computer Science,2024,Accenture,92,74,17.6,7.1,364,Yes,Hyderabad,Mass,18,10.5
+IIT Delhi,Tier 1,MBA,2024,Byju's,91,94,20.1,20.4,605,No,Bangalore,Good,-3,-0.3
+IIT Delhi,Tier 1,Data Science,2022,Tech Mahindra,96,88,35.1,15.4,701,No,Bangalore,Mass,8,19.7
+DY Patil College,Tier 3,Data Science,2021,Google,84,52,9.0,2.9,111,No,Mumbai,Top,32,6.1
+Symbiosis Pune,Tier 2,Computer Science,2022,Deloitte,81,74,11.1,8.1,451,No,Chennai,Good,7,3.0
+NIT Warangal,Tier 1,Civil,2021,Zomato,94,95,19.4,18.9,411,No,Kolkata,Good,-1,0.5
+Chandigarh University,Tier 3,Civil,2024,Deloitte,87,36,6.7,3.6,187,No,Mumbai,Good,51,3.1
+NIT Trichy,Tier 1,Civil,2021,Flipkart,94,90,39.0,19.3,623,No,Kolkata,Top,4,19.7
+IIT Bombay,Tier 1,Mechanical,2023,Accenture,100,80,30.7,31.1,492,No,Bangalore,Mass,20,-0.4
+KIIT Bhubaneswar,Tier 2,Mechanical,2022,Wipro,90,59,13.1,4.4,412,No,Delhi,Mass,31,8.7
+Symbiosis Pune,Tier 2,Civil,2022,Amazon,81,56,12.7,5.2,212,No,Chennai,Top,25,7.5
+Chandigarh University,Tier 3,Civil,2020,Zomato,75,47,8.7,3.5,235,Yes,Bangalore,Good,28,5.2
+Chandigarh University,Tier 3,Data Science,2024,Paytm,83,30,7.1,4.6,181,No,Delhi,Mass,53,2.5
+LPU Jalandhar,Tier 3,MBA,2024,Infosys,81,35,9.8,4.1,197,No,Bangalore,Mass,46,5.7
+MIT Pune,Tier 2,Computer Science,2021,Google,94,58,16.0,5.5,331,No,Mumbai,Top,36,10.5
+BITS Pilani,Tier 1,Mechanical,2023,HCL,91,89,25.8,25.8,446,Yes,Hyderabad,Mass,2,0.0
+IIT Delhi,Tier 1,Data Science,2024,Cognizant,98,88,19.0,21.3,458,No,Chennai,Mass,10,-2.3
+SRM University,Tier 2,Civil,2023,Wipro,91,59,17.2,4.7,250,No,Kolkata,Mass,32,12.5
+Chandigarh University,Tier 3,MBA,2020,Microsoft,93,52,8.7,3.0,238,Yes,Kolkata,Top,41,5.7
+NIT Trichy,Tier 1,IT,2022,Tech Mahindra,96,94,37.6,17.6,486,Yes,Kolkata,Mass,2,20.0
+IIT Madras,Tier 1,Electronics,2023,Capgemini,99,80,33.2,31.0,546,No,Hyderabad,Mass,19,2.2
+Christ University,Tier 3,Civil,2024,ICICI Bank,94,37,5.3,3.7,136,No,Mumbai,Good,57,1.6
+Chandigarh University,Tier 3,Mechanical,2022,Infosys,81,32,7.4,3.9,146,Yes,Chennai,Mass,49,3.5
+IIT Madras,Tier 1,Civil,2023,Zomato,100,84,22.6,22.0,530,Yes,Chennai,Good,16,0.6
+KIIT Bhubaneswar,Tier 2,IT,2023,Flipkart,86,55,8.5,7.9,245,Yes,Chennai,Top,31,0.6
+IIT Delhi,Tier 1,Computer Science,2021,Amazon,92,95,44.7,12.9,478,No,Pune,Top,-3,31.8
+NIT Warangal,Tier 1,Mechanical,2022,TCS,95,86,39.8,15.7,557,Yes,Chennai,Mass,9,24.1
+NIT Warangal,Tier 1,Computer Science,2023,Capgemini,90,90,34.9,15.1,608,No,Bangalore,Mass,0,19.8
+KIIT Bhubaneswar,Tier 2,Data Science,2021,Deloitte,82,68,10.9,5.6,286,No,Kolkata,Good,14,5.3
+Symbiosis Pune,Tier 2,Data Science,2024,Byju's,85,64,8.8,8.8,230,No,Chennai,Good,21,0.0
+IIT Madras,Tier 1,Electronics,2023,Byju's,90,95,31.7,27.1,714,No,Chennai,Good,-5,4.6
+Amity University,Tier 2,MBA,2021,Microsoft,83,66,16.5,5.1,366,Yes,Hyderabad,Top,17,11.4
+NIT Trichy,Tier 1,Computer Science,2021,Accenture,94,94,25.5,31.6,492,Yes,Hyderabad,Mass,0,-6.1
+DY Patil College,Tier 3,Civil,2022,Deloitte,76,52,5.7,4.9,106,No,Delhi,Good,24,0.8
+Manipal University,Tier 2,MBA,2021,Accenture,93,56,10.8,6.9,229,Yes,Kolkata,Mass,37,3.9
+Thapar University,Tier 2,IT,2023,Cognizant,88,65,16.6,4.1,352,No,Pune,Mass,23,12.5
+Thapar University,Tier 2,Computer Science,2020,Accenture,88,57,8.1,9.2,399,Yes,Delhi,Mass,31,-1.1
+Thapar University,Tier 2,IT,2024,TCS,84,59,9.1,4.5,250,No,Bangalore,Mass,25,4.6
+Amity University,Tier 2,MBA,2023,Infosys,85,56,9.7,7.6,363,No,Bangalore,Mass,29,2.1
+Lovely Professional University,Tier 3,Mechanical,2023,Microsoft,93,38,8.0,4.7,136,Yes,Delhi,Top,55,3.3
+Christ University,Tier 3,Mechanical,2024,Cognizant,83,54,5.8,4.8,205,No,Hyderabad,Mass,29,1.0
+LPU Jalandhar,Tier 3,Civil,2024,Google,75,42,7.2,3.5,182,No,Chennai,Top,33,3.7
+LPU Jalandhar,Tier 3,Civil,2021,Capgemini,85,32,9.0,3.4,166,Yes,Kolkata,Mass,53,5.6
+Symbiosis Pune,Tier 2,Civil,2023,Tech Mahindra,94,72,10.6,7.9,392,No,Kolkata,Mass,22,2.7
+KIIT Bhubaneswar,Tier 2,IT,2021,Wipro,84,70,15.0,4.5,261,No,Kolkata,Mass,14,10.5
+Manipal University,Tier 2,Electronics,2022,Ola,81,60,12.8,9.7,226,No,Pune,Mass,21,3.1
+Symbiosis Pune,Tier 2,Electronics,2021,Ola,84,61,16.0,8.3,303,Yes,Delhi,Mass,23,7.7
+KIIT Bhubaneswar,Tier 2,Electronics,2022,Flipkart,90,63,16.6,4.8,322,No,Pune,Top,27,11.8
+Thapar University,Tier 2,Mechanical,2020,Wipro,81,67,11.4,4.7,500,No,Delhi,Mass,14,6.7
+IIT Delhi,Tier 1,Mechanical,2023,TCS,100,80,20.3,28.9,521,Yes,Chennai,Mass,20,-8.6
+Thapar University,Tier 2,Data Science,2022,Wipro,89,58,9.5,9.6,452,Yes,Chennai,Mass,31,-0.1
+NIT Trichy,Tier 1,Electronics,2020,Google,95,87,43.2,24.0,660,Yes,Pune,Top,8,19.2
+VIT Vellore,Tier 2,MBA,2024,Deloitte,91,67,9.5,9.0,458,Yes,Bangalore,Good,24,0.5
+VIT Vellore,Tier 2,Civil,2021,Cognizant,82,69,13.0,9.7,397,No,Delhi,Mass,13,3.3
+SRM University,Tier 2,Computer Science,2020,Wipro,90,62,17.9,9.6,258,Yes,Pune,Mass,28,8.3
+IIT Madras,Tier 1,Data Science,2022,HCL,96,81,38.8,17.8,537,No,Mumbai,Mass,15,21.0
+BITS Pilani,Tier 1,MBA,2023,Accenture,91,86,24.4,32.3,431,No,Pune,Mass,5,-7.9
+Amity University,Tier 2,MBA,2024,Infosys,85,69,12.4,5.4,362,Yes,Delhi,Mass,16,7.0
+BITS Pilani,Tier 1,Electronics,2024,Deloitte,96,83,35.2,14.8,637,No,Pune,Good,13,20.4
+DY Patil College,Tier 3,Computer Science,2020,Infosys,77,46,6.1,4.5,241,Yes,Delhi,Mass,31,1.6
+IIT Madras,Tier 1,Electronics,2020,Amazon,100,86,37.8,19.6,608,No,Kolkata,Top,14,18.2
+BITS Pilani,Tier 1,Computer Science,2021,Ola,96,95,27.3,25.4,433,Yes,Kolkata,Mass,1,1.9
+IIT Bombay,Tier 1,Civil,2024,IBM,90,92,35.3,21.0,647,Yes,Delhi,Good,-2,14.3
+Manipal University,Tier 2,MBA,2024,Capgemini,93,76,15.6,8.5,214,Yes,Delhi,Mass,17,7.1
+LPU Jalandhar,Tier 3,Mechanical,2021,HDFC Bank,92,60,5.6,3.1,204,Yes,Hyderabad,Good,32,2.5
+Thapar University,Tier 2,Electronics,2023,TCS,92,64,9.7,6.5,319,Yes,Pune,Mass,28,3.2
+Chandigarh University,Tier 3,Electronics,2021,Capgemini,77,59,7.0,2.9,104,Yes,Chennai,Mass,18,4.1
+Symbiosis Pune,Tier 2,MBA,2022,IBM,91,65,11.0,5.1,337,No,Delhi,Good,26,5.9
+IIT Delhi,Tier 1,Data Science,2022,Amazon,91,85,38.1,34.3,683,Yes,Chennai,Top,6,3.8
+Amity University,Tier 2,MBA,2020,Tech Mahindra,86,75,15.5,6.6,500,Yes,Bangalore,Mass,11,8.9
+Symbiosis Pune,Tier 2,Civil,2021,Google,90,78,13.3,5.5,251,No,Mumbai,Top,12,7.8
+Symbiosis Pune,Tier 2,Data Science,2021,Amazon,90,56,11.8,7.5,326,No,Bangalore,Top,34,4.3
+LPU Jalandhar,Tier 3,IT,2020,Flipkart,86,53,8.5,3.7,295,No,Delhi,Top,33,4.8
+IIT Madras,Tier 1,Electronics,2023,Flipkart,92,83,30.8,20.6,684,Yes,Delhi,Top,9,10.2
+Amity University,Tier 2,Computer Science,2021,Deloitte,86,63,9.5,9.7,264,No,Kolkata,Good,23,-0.2
+SRM University,Tier 2,Civil,2024,Cognizant,95,70,16.7,5.9,355,No,Pune,Mass,25,10.8
+KIIT Bhubaneswar,Tier 2,MBA,2021,Infosys,80,75,8.1,6.5,490,Yes,Chennai,Mass,5,1.6
+VIT Vellore,Tier 2,IT,2023,Paytm,83,64,17.3,8.1,408,Yes,Hyderabad,Mass,19,9.2
+Manipal University,Tier 2,Electronics,2021,Paytm,91,61,12.5,9.8,428,No,Delhi,Mass,30,2.7
+NIT Trichy,Tier 1,Electronics,2024,Paytm,95,91,36.3,32.2,442,Yes,Mumbai,Mass,4,4.1
+DY Patil College,Tier 3,MBA,2022,Microsoft,82,58,9.8,4.8,262,No,Delhi,Top,24,5.0
+Amity University,Tier 2,MBA,2022,Zomato,87,56,14.8,6.2,456,Yes,Mumbai,Good,31,8.6
+NIT Warangal,Tier 1,MBA,2023,HDFC Bank,88,86,19.1,28.5,504,Yes,Pune,Good,2,-9.4
+SRM University,Tier 2,Mechanical,2023,IBM,90,58,17.2,8.9,272,No,Delhi,Good,32,8.3
+NIT Warangal,Tier 1,IT,2024,Byju's,94,87,35.2,12.5,591,No,Pune,Good,7,22.7
+IIT Madras,Tier 1,Civil,2022,HDFC Bank,100,93,43.8,34.2,676,No,Chennai,Good,7,9.6
+IIT Delhi,Tier 1,MBA,2022,Infosys,89,90,29.7,25.9,486,No,Pune,Mass,-1,3.8
+BITS Pilani,Tier 1,Computer Science,2022,Wipro,94,80,42.8,31.4,800,Yes,Mumbai,Mass,14,11.4
+Symbiosis Pune,Tier 2,Electronics,2022,Flipkart,88,60,16.6,8.0,325,Yes,Chennai,Top,28,8.6
+Thapar University,Tier 2,Civil,2024,Capgemini,89,63,11.3,9.6,475,No,Hyderabad,Mass,26,1.7
+KIIT Bhubaneswar,Tier 2,Mechanical,2023,Cognizant,80,73,10.7,8.1,416,Yes,Delhi,Mass,7,2.6
+Symbiosis Pune,Tier 2,MBA,2023,IBM,91,58,9.0,8.7,484,No,Chennai,Good,33,0.3
+LPU Jalandhar,Tier 3,Data Science,2020,Google,91,42,8.3,3.1,215,Yes,Kolkata,Top,49,5.2
+NIT Trichy,Tier 1,Electronics,2023,ICICI Bank,100,87,28.6,24.7,421,Yes,Kolkata,Good,13,3.9
+LPU Jalandhar,Tier 3,Data Science,2022,Microsoft,91,30,8.9,3.3,100,Yes,Mumbai,Top,61,5.6
+Symbiosis Pune,Tier 2,IT,2021,Byju's,94,56,15.5,9.8,437,No,Hyderabad,Good,38,5.7
+Christ University,Tier 3,MBA,2022,TCS,90,48,8.7,3.4,258,Yes,Mumbai,Mass,42,5.3
+SRM University,Tier 2,MBA,2022,Capgemini,81,77,13.9,8.9,348,Yes,Pune,Mass,4,5.0
+Lovely Professional University,Tier 3,Data Science,2023,Tech Mahindra,84,45,6.0,2.8,267,No,Pune,Mass,39,3.2
+DY Patil College,Tier 3,MBA,2020,HDFC Bank,95,52,6.7,4.7,142,Yes,Mumbai,Good,43,2.0
+Chandigarh University,Tier 3,MBA,2024,Byju's,81,49,8.5,4.6,100,No,Mumbai,Good,32,3.9
+LPU Jalandhar,Tier 3,Civil,2021,HDFC Bank,85,34,5.9,3.5,115,No,Kolkata,Good,51,2.4
+IIT Madras,Tier 1,Computer Science,2021,Tech Mahindra,96,91,32.8,32.9,646,Yes,Mumbai,Mass,5,-0.1
+Thapar University,Tier 2,MBA,2020,Ola,82,57,14.7,6.4,339,No,Kolkata,Mass,25,8.3
+IIT Delhi,Tier 1,MBA,2022,ICICI Bank,89,87,40.5,34.5,706,Yes,Kolkata,Good,2,6.0
+Manipal University,Tier 2,Mechanical,2024,HCL,85,60,8.1,5.5,328,Yes,Chennai,Mass,25,2.6
+MIT Pune,Tier 2,Civil,2024,Capgemini,80,70,9.0,4.5,394,No,Mumbai,Mass,10,4.5
+Thapar University,Tier 2,Electronics,2024,Flipkart,82,57,9.0,8.9,379,No,Delhi,Top,25,0.1
+SRM University,Tier 2,Computer Science,2023,Amazon,86,76,12.5,5.4,308,No,Delhi,Top,10,7.1
+IIT Bombay,Tier 1,Electronics,2022,TCS,98,90,23.9,16.8,699,No,Kolkata,Mass,8,7.1
+IIT Madras,Tier 1,Electronics,2021,HCL,98,81,25.6,32.5,661,Yes,Mumbai,Mass,17,-6.9
+Amity University,Tier 2,IT,2021,Paytm,86,56,9.9,9.5,344,Yes,Bangalore,Mass,30,0.4
+KIIT Bhubaneswar,Tier 2,IT,2022,Microsoft,93,66,8.2,7.8,223,Yes,Delhi,Top,27,0.4
+KIIT Bhubaneswar,Tier 2,Electronics,2021,TCS,83,75,8.9,9.3,282,No,Chennai,Mass,8,-0.4
+IIT Bombay,Tier 1,Data Science,2023,Flipkart,91,84,43.3,29.6,778,Yes,Hyderabad,Top,7,13.7
+SRM University,Tier 2,Mechanical,2024,Infosys,93,77,14.6,6.4,473,No,Mumbai,Mass,16,8.2
+KIIT Bhubaneswar,Tier 2,IT,2021,HDFC Bank,82,72,16.4,4.2,488,No,Kolkata,Good,10,12.2
+IIT Delhi,Tier 1,IT,2023,ICICI Bank,99,83,43.7,31.9,435,Yes,Mumbai,Good,16,11.8
+BITS Pilani,Tier 1,IT,2024,Tech Mahindra,98,84,35.2,30.9,553,No,Kolkata,Mass,14,4.3
+Chandigarh University,Tier 3,IT,2022,Ola,79,45,8.5,4.9,122,Yes,Mumbai,Mass,34,3.6
+Lovely Professional University,Tier 3,Computer Science,2022,Microsoft,75,37,5.6,3.7,201,No,Hyderabad,Top,38,1.9
+LPU Jalandhar,Tier 3,Electronics,2023,Amazon,89,40,9.3,3.5,278,No,Chennai,Top,49,5.8
+SRM University,Tier 2,Data Science,2023,Accenture,90,72,9.3,9.0,262,Yes,Kolkata,Mass,18,0.3
+BITS Pilani,Tier 1,Data Science,2023,Microsoft,88,91,35.7,28.5,471,No,Bangalore,Top,-3,7.2
+KIIT Bhubaneswar,Tier 2,Computer Science,2021,Microsoft,82,69,17.0,9.3,484,Yes,Kolkata,Top,13,7.7
+Manipal University,Tier 2,Civil,2022,Flipkart,82,78,13.7,8.9,343,Yes,Chennai,Top,4,4.8
+Chandigarh University,Tier 3,Data Science,2021,Byju's,76,36,9.8,4.6,210,No,Mumbai,Good,40,5.2
+IIT Madras,Tier 1,Civil,2021,Infosys,90,80,42.2,28.1,507,No,Delhi,Mass,10,14.1
+Chandigarh University,Tier 3,Data Science,2024,Microsoft,83,52,8.5,3.8,256,Yes,Delhi,Top,31,4.7
+NMIMS Mumbai,Tier 2,MBA,2023,Ola,82,67,10.5,6.1,458,No,Pune,Mass,15,4.4
+Manipal University,Tier 2,Civil,2021,Capgemini,87,66,12.7,7.6,362,No,Kolkata,Mass,21,5.1
+MIT Pune,Tier 2,Computer Science,2024,Tech Mahindra,88,78,17.4,8.9,375,Yes,Hyderabad,Mass,10,8.5
+MIT Pune,Tier 2,MBA,2020,Amazon,93,59,14.4,8.4,333,No,Pune,Top,34,6.0
+NIT Trichy,Tier 1,Electronics,2024,Amazon,94,88,42.9,22.4,785,No,Kolkata,Top,6,20.5
+BITS Pilani,Tier 1,Data Science,2020,Microsoft,95,81,25.5,12.6,762,No,Delhi,Top,14,12.9
+MIT Pune,Tier 2,Civil,2020,Ola,92,70,12.3,4.3,431,Yes,Bangalore,Mass,22,8.0
+Manipal University,Tier 2,IT,2020,HCL,93,77,17.0,7.8,339,No,Bangalore,Mass,16,9.2
+Chandigarh University,Tier 3,Civil,2020,Tech Mahindra,85,44,8.8,4.1,162,Yes,Pune,Mass,41,4.7
+Symbiosis Pune,Tier 2,Mechanical,2023,Ola,80,72,11.2,8.7,364,Yes,Delhi,Mass,8,2.5
+Christ University,Tier 3,IT,2021,TCS,87,39,5.8,2.8,187,Yes,Delhi,Mass,48,3.0
+DY Patil College,Tier 3,IT,2021,Tech Mahindra,78,47,5.4,3.5,153,Yes,Mumbai,Mass,31,1.9
+IIT Delhi,Tier 1,IT,2020,Ola,96,95,39.0,26.5,635,Yes,Hyderabad,Mass,1,12.5
+LPU Jalandhar,Tier 3,Data Science,2021,Ola,75,36,6.9,3.3,253,No,Chennai,Mass,39,3.6
+IIT Madras,Tier 1,MBA,2020,Cognizant,98,85,27.0,13.9,568,No,Bangalore,Mass,13,13.1
+MIT Pune,Tier 2,Data Science,2021,Ola,82,72,8.6,4.9,208,No,Chennai,Mass,10,3.7
+SRM University,Tier 2,Civil,2024,Google,81,66,17.6,7.1,268,Yes,Hyderabad,Top,15,10.5
+MIT Pune,Tier 2,Data Science,2023,HDFC Bank,82,65,10.6,9.8,201,Yes,Mumbai,Good,17,0.8
+NIT Trichy,Tier 1,IT,2022,Byju's,93,94,29.9,31.1,711,No,Mumbai,Good,-1,-1.2
+Christ University,Tier 3,MBA,2020,Zomato,91,38,7.5,4.4,221,No,Kolkata,Good,53,3.1
+Lovely Professional University,Tier 3,Mechanical,2024,Amazon,78,57,9.6,4.6,101,No,Mumbai,Top,21,5.0
+IIT Bombay,Tier 1,Computer Science,2024,HDFC Bank,92,85,34.5,27.8,404,No,Mumbai,Good,7,6.7
+DY Patil College,Tier 3,Mechanical,2023,Infosys,84,32,5.9,4.5,272,No,Hyderabad,Mass,52,1.4
+LPU Jalandhar,Tier 3,Electronics,2023,Wipro,94,46,7.5,3.3,144,No,Bangalore,Mass,48,4.2
+Manipal University,Tier 2,MBA,2020,Infosys,82,59,9.4,6.9,411,No,Mumbai,Mass,23,2.5
+IIT Delhi,Tier 1,MBA,2020,Microsoft,92,94,38.8,28.9,684,Yes,Hyderabad,Top,-2,9.9
+VIT Vellore,Tier 2,IT,2024,Paytm,94,64,10.2,5.6,450,No,Kolkata,Mass,30,4.6
+Lovely Professional University,Tier 3,Mechanical,2024,Microsoft,87,56,8.2,4.2,295,No,Pune,Top,31,4.0
+NMIMS Mumbai,Tier 2,Civil,2023,TCS,92,63,17.1,9.0,401,Yes,Delhi,Mass,29,8.1
+Thapar University,Tier 2,Electronics,2020,ICICI Bank,80,72,15.2,8.8,475,No,Mumbai,Good,8,6.4
+Chandigarh University,Tier 3,Data Science,2020,HDFC Bank,90,41,5.5,3.0,120,Yes,Delhi,Good,49,2.5
+LPU Jalandhar,Tier 3,MBA,2024,TCS,80,44,5.4,3.5,266,Yes,Mumbai,Mass,36,1.9
+IIT Delhi,Tier 1,Data Science,2022,HCL,96,80,33.4,16.2,733,No,Delhi,Mass,16,17.2
+VIT Vellore,Tier 2,Mechanical,2024,Paytm,87,75,10.5,9.3,239,Yes,Pune,Mass,12,1.2
+SRM University,Tier 2,IT,2022,Google,84,71,12.5,9.7,475,No,Pune,Top,13,2.8
+DY Patil College,Tier 3,Civil,2020,Cognizant,87,42,9.5,4.7,107,No,Delhi,Mass,45,4.8
+NIT Warangal,Tier 1,IT,2024,HCL,100,85,22.0,17.2,743,Yes,Bangalore,Mass,15,4.8
+Symbiosis Pune,Tier 2,Electronics,2023,Amazon,89,55,14.4,9.7,427,Yes,Chennai,Top,34,4.7
+LPU Jalandhar,Tier 3,Data Science,2021,HCL,95,49,9.7,4.8,272,No,Bangalore,Mass,46,4.9
+Chandigarh University,Tier 3,Data Science,2020,Infosys,79,57,8.3,4.1,131,No,Delhi,Mass,22,4.2
+NIT Trichy,Tier 1,Mechanical,2020,TCS,92,91,25.2,26.4,580,No,Chennai,Mass,1,-1.2
+IIT Bombay,Tier 1,Data Science,2024,Cognizant,98,87,36.9,32.9,592,Yes,Pune,Mass,11,4.0
+Thapar University,Tier 2,IT,2021,Ola,91,65,17.0,9.8,383,Yes,Chennai,Mass,26,7.2
+Amity University,Tier 2,Electronics,2021,Cognizant,80,78,13.7,5.2,398,Yes,Chennai,Mass,2,8.5
+BITS Pilani,Tier 1,MBA,2021,Accenture,96,82,31.9,28.1,490,Yes,Kolkata,Mass,14,3.8
+Symbiosis Pune,Tier 2,Civil,2024,ICICI Bank,84,76,17.4,5.0,204,Yes,Mumbai,Good,8,12.4
+DY Patil College,Tier 3,Mechanical,2024,Tech Mahindra,78,60,7.5,3.5,131,No,Pune,Mass,18,4.0
+IIT Bombay,Tier 1,Mechanical,2022,Wipro,88,92,29.8,21.9,636,Yes,Delhi,Mass,-4,7.9
+DY Patil College,Tier 3,Data Science,2022,Tech Mahindra,75,36,9.2,3.2,194,Yes,Mumbai,Mass,39,6.0
+Manipal University,Tier 2,Electronics,2022,Capgemini,92,71,15.8,4.5,298,No,Delhi,Mass,21,11.3
+IIT Madras,Tier 1,Data Science,2023,Ola,96,95,39.2,20.5,627,No,Mumbai,Mass,1,18.7
+Amity University,Tier 2,Mechanical,2020,Accenture,82,72,13.4,9.7,204,Yes,Bangalore,Mass,10,3.7
+NIT Trichy,Tier 1,Civil,2022,HCL,92,84,18.1,14.7,513,Yes,Bangalore,Mass,8,3.4
+LPU Jalandhar,Tier 3,Civil,2023,Zomato,81,49,9.8,4.3,290,Yes,Mumbai,Good,32,5.5
+NIT Trichy,Tier 1,Mechanical,2023,HCL,99,89,40.1,22.0,410,No,Hyderabad,Mass,10,18.1
+NIT Warangal,Tier 1,IT,2024,Cognizant,99,90,31.0,33.2,788,No,Bangalore,Mass,9,-2.2
+Chandigarh University,Tier 3,Data Science,2021,Amazon,86,43,7.8,3.6,171,Yes,Mumbai,Top,43,4.2
+Symbiosis Pune,Tier 2,IT,2021,IBM,86,75,17.4,8.0,383,Yes,Bangalore,Good,11,9.4
+Lovely Professional University,Tier 3,Data Science,2022,HDFC Bank,88,40,6.8,2.8,149,Yes,Mumbai,Good,48,4.0
+SRM University,Tier 2,Civil,2020,HCL,84,58,14.8,8.3,246,No,Mumbai,Mass,26,6.5
+Manipal University,Tier 2,IT,2020,Amazon,85,58,12.0,5.1,355,No,Hyderabad,Top,27,6.9
+Chandigarh University,Tier 3,Data Science,2020,Byju's,80,46,8.2,4.7,283,Yes,Delhi,Good,34,3.5
+Chandigarh University,Tier 3,Electronics,2023,Paytm,82,51,9.8,4.5,156,No,Delhi,Mass,31,5.3
+Amity University,Tier 2,Computer Science,2023,Tech Mahindra,88,57,8.9,5.7,319,Yes,Pune,Mass,31,3.2
+LPU Jalandhar,Tier 3,MBA,2023,Microsoft,81,31,7.7,3.7,226,Yes,Hyderabad,Top,50,4.0
+DY Patil College,Tier 3,Mechanical,2024,Ola,78,56,9.8,2.8,192,Yes,Bangalore,Mass,22,7.0
+NIT Warangal,Tier 1,Data Science,2023,Amazon,90,84,20.2,31.7,418,Yes,Hyderabad,Top,6,-11.5
+Christ University,Tier 3,Electronics,2020,Capgemini,93,35,7.3,4.0,171,No,Delhi,Mass,58,3.3
+VIT Vellore,Tier 2,Civil,2020,Zomato,81,56,15.7,10.0,452,No,Chennai,Good,25,5.7
+Thapar University,Tier 2,Computer Science,2021,Zomato,94,61,14.5,5.7,307,No,Pune,Good,33,8.8
+Lovely Professional University,Tier 3,MBA,2020,Cognizant,95,33,5.9,4.2,101,Yes,Delhi,Mass,62,1.7
+NIT Warangal,Tier 1,Data Science,2023,Amazon,96,95,19.1,21.6,500,No,Chennai,Top,1,-2.5
+IIT Madras,Tier 1,Civil,2023,TCS,89,86,28.4,21.4,726,Yes,Chennai,Mass,3,7.0
+SRM University,Tier 2,Data Science,2022,Ola,89,58,9.9,4.9,402,No,Bangalore,Mass,31,5.0
+Manipal University,Tier 2,Computer Science,2024,Capgemini,82,56,15.0,5.7,256,No,Hyderabad,Mass,26,9.3
+MIT Pune,Tier 2,Electronics,2020,Ola,88,73,17.0,5.6,342,No,Kolkata,Mass,15,11.4
+Lovely Professional University,Tier 3,Computer Science,2024,Infosys,78,50,8.2,4.0,245,No,Bangalore,Mass,28,4.2
+SRM University,Tier 2,Data Science,2020,Amazon,86,67,11.6,9.4,456,No,Bangalore,Top,19,2.2
+IIT Bombay,Tier 1,IT,2021,Paytm,99,95,20.3,20.5,652,Yes,Mumbai,Mass,4,-0.2
